@@ -29,7 +29,7 @@ DB_CONFIG = {
     'host': 'localhost',
     'database': 'fleetlogix_db',
     'user': 'postgres',
-    'password': '19966991Mp@',  # Cambiar por tu contraseña
+    'password': '',  
     'port': 5432
 }
 

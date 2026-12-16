@@ -1,0 +1,1494 @@
+2026-12-12 20:15:32,188 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-12 20:15:32,188 - INFO - building a new HTTP client proxy_mode=env
+2026-12-12 20:15:32,193 - INFO - Starting Snowflake login process
+2026-12-12 20:15:32,193 - INFO - Making Snowflake login request login_url=https://OBIEBSR-LC24442.snowflakecomputing.com/session/v1/login-request
+2026-12-12 20:15:35,269 - INFO - Snowflake login completed successfully session_id=6586298385 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-12 20:15:35,284 - INFO - Closing connection
+2026-12-12 20:15:35,285 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-12 20:15:35,434 - INFO - Initiating session logout
+2026-12-12 20:15:35,582 - INFO - Session logout completed successfully
+2026-12-12 20:15:35,583 - INFO - Logout completed successfully
+2026-12-12 20:15:35,583 - INFO - Connection closed successfully
+2026-12-12 22:48:47,323 - INFO - Iniciando prueba de dimensiones...
+2026-12-12 22:48:47,385 - INFO -  Conectado a PostgreSQL
+2026-12-12 22:48:47,421 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-12 22:48:47,422 - INFO - building a new HTTP client proxy_mode=env
+2026-12-12 22:48:47,433 - INFO - Starting Snowflake login process
+2026-12-12 22:48:47,436 - INFO - Making Snowflake login request login_url=https://OBIEBSR-LC24442.snowflakecomputing.com/session/v1/login-request
+2026-12-12 22:48:49,749 - INFO - Snowflake login completed successfully session_id=6586249385 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-12 22:48:49,771 - INFO -  Conectado a Snowflake
+2026-12-12 22:48:49,772 - INFO -  Iniciando carga de las seis dimensiones...
+2026-12-12 22:48:49,774 - INFO -  Cargando DIM_CUSTOMER...
+2026-12-12 22:48:50,691 - INFO - Executing sync query request_id=9a3ab2c3-236b-4c52-b47a-a37304958ac5
+2026-12-12 22:48:51,414 - INFO - Executing sync query request_id=d0884095-ebaa-4b4b-a899-30d0f213f7c2
+2026-12-12 22:48:57,115 - INFO -  Lote procesado: 10000/341265
+2026-12-12 22:48:57,183 - INFO - Executing sync query request_id=8db8c309-67b9-4ecf-97ec-b303c80c9cb8
+2026-12-12 22:49:02,783 - INFO -  Lote procesado: 20000/341265
+2026-12-12 22:49:02,849 - INFO - Executing sync query request_id=3e6e2202-3842-4963-97e2-911b52acf006
+2026-12-12 22:49:08,181 - INFO -  Lote procesado: 30000/341265
+2026-12-12 22:49:08,263 - INFO - Executing sync query request_id=feaf8a3a-ae07-4353-91e1-c2009209253e
+2026-12-12 22:49:13,352 - INFO -  Lote procesado: 40000/341265
+2026-12-12 22:49:13,416 - INFO - Executing sync query request_id=ea0319ad-cbcc-4595-8d53-0f65f56b8398
+2026-12-12 22:49:17,793 - INFO -  Lote procesado: 50000/341265
+2026-12-12 22:49:17,858 - INFO - Executing sync query request_id=4486e963-8c50-4509-a9d7-37d521f093df
+2026-12-12 22:49:22,420 - INFO -  Lote procesado: 60000/341265
+2026-12-12 22:49:22,487 - INFO - Executing sync query request_id=8cc43133-fb27-4a3c-bbe9-f495d9b6608f
+2026-12-12 22:49:27,134 - INFO -  Lote procesado: 70000/341265
+2026-12-12 22:49:27,198 - INFO - Executing sync query request_id=0c1f0519-8df3-49f5-8184-d18acf92faae
+2026-12-12 22:49:31,782 - INFO -  Lote procesado: 80000/341265
+2026-12-12 22:49:31,848 - INFO - Executing sync query request_id=732e28df-f6db-4f59-bcfb-5807254d45ca
+2026-12-12 22:49:36,050 - INFO -  Lote procesado: 90000/341265
+2026-12-12 22:49:36,116 - INFO - Executing sync query request_id=a9e158fb-c810-4c75-9028-6be6e4f92451
+2026-12-12 22:49:40,385 - INFO -  Lote procesado: 100000/341265
+2026-12-12 22:49:40,452 - INFO - Executing sync query request_id=ac0348ce-805d-4703-8681-498e50f645f7
+2026-12-12 22:49:44,913 - INFO -  Lote procesado: 110000/341265
+2026-12-12 22:49:44,978 - INFO - Executing sync query request_id=3be29994-27db-41fd-88f8-dd3cc7e5c01c
+2026-12-12 22:49:49,523 - INFO -  Lote procesado: 120000/341265
+2026-12-12 22:49:49,589 - INFO - Executing sync query request_id=de9e3e30-04d2-4942-9fc5-d891ce8749e9
+2026-12-12 22:49:54,684 - INFO -  Lote procesado: 130000/341265
+2026-12-12 22:49:54,766 - INFO - Executing sync query request_id=128e1af0-b7da-4664-941f-67edb4f144a4
+2026-12-12 22:49:59,660 - INFO -  Lote procesado: 140000/341265
+2026-12-12 22:49:59,725 - INFO - Executing sync query request_id=22131db4-d6a5-49f1-864d-d6eaa594a906
+2026-12-12 22:50:04,994 - INFO -  Lote procesado: 150000/341265
+2026-12-12 22:50:05,070 - INFO - Executing sync query request_id=0bb74122-d51a-4d56-a60c-5961e60a3db8
+2026-12-12 22:50:10,759 - INFO -  Lote procesado: 160000/341265
+2026-12-12 22:50:10,825 - INFO - Executing sync query request_id=e902dc16-899f-4b5d-a283-31c454f08264
+2026-12-12 22:50:16,362 - INFO -  Lote procesado: 170000/341265
+2026-12-12 22:50:16,426 - INFO - Executing sync query request_id=fd271cf9-f275-4f18-8316-d40e2586ae78
+2026-12-12 22:50:21,174 - INFO -  Lote procesado: 180000/341265
+2026-12-12 22:50:21,240 - INFO - Executing sync query request_id=07e00538-72eb-4564-9223-5fc117bdffc5
+2026-12-12 22:50:26,487 - INFO -  Lote procesado: 190000/341265
+2026-12-12 22:50:26,555 - INFO - Executing sync query request_id=cbf524cc-fad4-4e15-9384-9cb5f0f89f53
+2026-12-12 22:50:31,399 - INFO -  Lote procesado: 200000/341265
+2026-12-12 22:50:31,463 - INFO - Executing sync query request_id=6eee6f57-caad-4c5d-b596-48e657685bd8
+2026-12-12 22:50:36,240 - INFO -  Lote procesado: 210000/341265
+2026-12-12 22:50:36,307 - INFO - Executing sync query request_id=b725608b-d267-4c46-8dc5-eccef6a40308
+2026-12-12 22:50:41,166 - INFO -  Lote procesado: 220000/341265
+2026-12-12 22:50:41,232 - INFO - Executing sync query request_id=c234d08e-bf06-4695-a537-53a3eea693a1
+2026-12-12 22:50:46,151 - INFO -  Lote procesado: 230000/341265
+2026-12-12 22:50:46,216 - INFO - Executing sync query request_id=7f142151-6f1a-45a3-af74-6ae8731b00a8
+2026-12-12 22:50:50,742 - INFO -  Lote procesado: 240000/341265
+2026-12-12 22:50:50,809 - INFO - Executing sync query request_id=5c397a69-e50a-43ec-b17c-761de220741a
+2026-12-12 22:50:55,888 - INFO -  Lote procesado: 250000/341265
+2026-12-12 22:50:55,957 - INFO - Executing sync query request_id=c309e153-d366-485f-9a21-7fa826da533e
+2026-12-12 22:51:00,947 - INFO -  Lote procesado: 260000/341265
+2026-12-12 22:51:01,014 - INFO - Executing sync query request_id=1066286a-0a7f-4e12-8158-21cf4fecc798
+2026-12-12 22:51:06,301 - INFO -  Lote procesado: 270000/341265
+2026-12-12 22:51:06,367 - INFO - Executing sync query request_id=537c85b9-1827-4756-9479-2ac3d79d7270
+2026-12-12 22:51:11,532 - INFO -  Lote procesado: 280000/341265
+2026-12-12 22:51:11,599 - INFO - Executing sync query request_id=9011ba1b-8d8a-4720-87b8-66ca78330056
+2026-12-12 22:51:16,552 - INFO -  Lote procesado: 290000/341265
+2026-12-12 22:51:16,620 - INFO - Executing sync query request_id=42af305d-4005-4686-bc5c-6342b4a97507
+2026-12-12 22:51:21,236 - INFO -  Lote procesado: 300000/341265
+2026-12-12 22:51:21,300 - INFO - Executing sync query request_id=a4fa3c17-9898-48ae-90b6-6ee06ec145b0
+2026-12-12 22:51:25,927 - INFO -  Lote procesado: 310000/341265
+2026-12-12 22:51:25,992 - INFO - Executing sync query request_id=4e2ba536-cb42-4515-91ff-9a1f484e5561
+2026-12-12 22:51:31,179 - INFO -  Lote procesado: 320000/341265
+2026-12-12 22:51:31,245 - INFO - Executing sync query request_id=1198426c-8b60-4c89-aaec-592a09f72839
+2026-12-12 22:51:36,585 - INFO -  Lote procesado: 330000/341265
+2026-12-12 22:51:36,651 - INFO - Executing sync query request_id=4a77ae56-bcfc-4d82-8a8d-f9d4fa4152ef
+2026-12-12 22:51:42,062 - INFO -  Lote procesado: 340000/341265
+2026-12-12 22:51:42,072 - INFO - Executing sync query request_id=1ffafdf9-5cc3-4edc-8590-a07728859137
+2026-12-12 22:51:42,985 - INFO -  Lote procesado: 341265/341265
+2026-12-12 22:51:42,986 - INFO - Executing sync query request_id=5af8f33e-2cf8-469e-be35-9c81de435f81
+2026-12-12 22:51:44,408 - INFO -  DIM_CUSTOMER: 341265 clientes procesados.
+2026-12-12 22:51:44,408 - INFO -  Cargando DIM_DRIVER...
+2026-12-12 22:51:44,440 - INFO - Executing sync query request_id=d212923f-2d3a-4fe5-a300-df34e6bc79ab
+2026-12-12 22:51:44,781 - INFO - Executing sync query request_id=cd548fc6-7cfe-488c-810e-8666ec40c525
+2026-12-12 22:51:45,436 - INFO -  Lote procesado: 400/400
+2026-12-12 22:51:45,437 - INFO - Executing sync query request_id=61e03982-9674-4fe2-a9bd-5f854ffdf2c2
+2026-12-12 22:51:45,931 - INFO - Executing sync query request_id=0ebf9159-626f-4897-916b-6b724e11223b
+2026-12-12 22:51:46,513 - INFO -  DIM_DRIVER: 400 conductores procesados.
+2026-12-12 22:51:46,514 - INFO -  Cargando DIM_ROUTE...
+2026-12-12 22:51:46,523 - INFO - Executing sync query request_id=cd25fdca-c2fd-4bb2-95d0-606ee8e3348c
+2026-12-12 22:51:46,842 - INFO - Executing sync query request_id=839ec714-c50e-477b-8c14-e0c3b8db27a8
+2026-12-12 22:51:47,344 - INFO -  Lote procesado: 50/50
+2026-12-12 22:51:47,345 - INFO - Executing sync query request_id=906eacbe-22a0-44c4-9525-7481bd98dae8
+2026-12-12 22:51:48,091 - INFO -  DIM_ROUTE: 50 rutas procesadas.
+2026-12-12 22:51:48,091 - INFO -  Cargando DIM_VEHICLE...
+2026-12-12 22:51:48,112 - INFO - Executing sync query request_id=3d20c420-6dbc-496c-b5aa-8fe8b1ce85c1
+2026-12-12 22:51:48,866 - INFO - Executing sync query request_id=b0e913c5-bd68-432e-809d-1e981b80b0bf
+2026-12-12 22:51:49,523 - INFO -  Lote procesado: 200/200
+2026-12-12 22:51:49,524 - INFO - Executing sync query request_id=55843a46-2fc1-4274-bc1d-cf4a45c1feb8
+2026-12-12 22:51:49,982 - INFO - Executing sync query request_id=06bad397-cd4a-478c-b800-c707953b09b7
+2026-12-12 22:51:50,663 - INFO -  DIM_VEHICLE: 200 vehículos procesados.
+2026-12-12 22:51:50,663 - INFO -  Cargando DIM_DATE...
+2026-12-12 22:51:50,790 - INFO - Executing sync query request_id=bdd1d040-fdf5-459e-aa1f-7919836a79b6
+2026-12-12 22:51:51,198 - INFO - Executing sync query request_id=88bb8dca-9281-4c7f-843d-7920255fe31c
+2026-12-12 22:51:52,546 - INFO -  Lote procesado: 732/732
+2026-12-12 22:51:52,547 - INFO - Executing sync query request_id=e1d63d96-d2ec-4630-8d47-470ef9cccb30
+2026-12-12 22:51:53,168 - INFO -  DIM_DATE: 732 fechas procesadas.
+2026-12-12 22:51:53,169 - INFO -  Cargando DIM_TIME...
+2026-12-12 22:51:54,533 - INFO - Executing sync query request_id=e4461a89-970d-4947-b4f8-897e02335d20
+2026-12-12 22:51:54,875 - INFO - Executing sync query request_id=bfcee625-7832-4ff1-88e2-6a655647e999
+2026-12-12 22:51:55,813 - INFO -  Lote procesado: 948/948
+2026-12-12 22:51:55,814 - INFO - Executing sync query request_id=f09f55e3-75c1-408d-b3e9-f171f461acb8
+2026-12-12 22:51:56,403 - INFO -  DIM_TIME: 948 horarios procesados.
+2026-12-12 22:51:56,405 - INFO - Executing sync query request_id=92c30ab5-eda1-4d33-b064-76af00ec6ed2
+2026-12-12 22:51:56,581 - INFO -  Las seis dimensiones fueron procesadas correctamente.
+2026-12-12 22:51:56,634 - INFO - Carga de dimensiones finalizada correctamente.
+2026-12-12 22:51:56,660 - INFO - Closing connection
+2026-12-12 22:51:56,660 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-12 22:51:56,840 - INFO - Initiating session logout
+2026-12-12 22:51:57,005 - INFO - Session logout completed successfully
+2026-12-12 22:51:57,006 - INFO - Logout completed successfully
+2026-12-12 22:51:57,007 - INFO - Connection closed successfully
+2026-12-12 22:51:57,012 - INFO -  Conexiones cerradas
+2026-12-12 23:49:29,192 - INFO - Iniciando prueba de dimensiones...
+2026-12-12 23:49:29,256 - INFO -  Conectado a PostgreSQL
+2026-12-12 23:49:29,268 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-12 23:49:29,268 - INFO - building a new HTTP client proxy_mode=env
+2026-12-12 23:49:29,274 - INFO - Starting Snowflake login process
+2026-12-12 23:49:29,274 - INFO - Making Snowflake login request login_url=https://OBIEBSR-LC24442.snowflakecomputing.com/session/v1/login-request
+2026-12-12 23:49:32,300 - INFO - Snowflake login completed successfully session_id=6586298429 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-12 23:49:32,315 - INFO -  Conectado a Snowflake
+2026-12-12 23:49:32,315 - INFO -  Iniciando carga de las seis dimensiones...
+2026-12-12 23:49:32,316 - INFO -  Cargando DIM_CUSTOMER...
+2026-12-12 23:49:33,160 - INFO - Executing sync query request_id=309b93cd-31a7-47e5-b827-d93ca20a7c28
+2026-12-12 23:49:33,814 - INFO - Executing sync query request_id=e35888ea-275c-4710-a8c0-74453e1442e9
+2026-12-12 23:49:39,212 - INFO -  Lote procesado: 10000/341265
+2026-12-12 23:49:39,276 - INFO - Executing sync query request_id=28cf106f-bf39-4ba4-92a4-5297b4f5c607
+2026-12-12 23:49:46,107 - INFO -  Lote procesado: 20000/341265
+2026-12-12 23:49:46,175 - INFO - Executing sync query request_id=071b8732-9c7d-4425-bcb7-8e49676d2c64
+2026-12-12 23:49:51,155 - INFO -  Lote procesado: 30000/341265
+2026-12-12 23:49:51,221 - INFO - Executing sync query request_id=8d3b1783-51fc-4a61-bfe5-ac8e888d9f63
+2026-12-12 23:49:56,003 - INFO -  Lote procesado: 40000/341265
+2026-12-12 23:49:56,087 - INFO - Executing sync query request_id=08b882da-82c3-41fc-beef-9a87dcb8b185
+2026-12-12 23:50:00,598 - INFO -  Lote procesado: 50000/341265
+2026-12-12 23:50:00,663 - INFO - Executing sync query request_id=74806d2f-ce0d-4087-ad8b-10a32fa0a0e7
+2026-12-12 23:50:05,782 - INFO -  Lote procesado: 60000/341265
+2026-12-12 23:50:05,848 - INFO - Executing sync query request_id=ddb371c1-52fb-4634-bda3-6f619d00144d
+2026-12-12 23:50:11,131 - INFO -  Lote procesado: 70000/341265
+2026-12-12 23:50:11,202 - INFO - Executing sync query request_id=e2c806af-81af-42da-a91e-65446f7b6b0f
+2026-12-12 23:50:16,375 - INFO -  Lote procesado: 80000/341265
+2026-12-12 23:50:16,441 - INFO - Executing sync query request_id=dc76045c-cdde-41d7-bb32-a0bb42c287fa
+2026-12-12 23:50:21,328 - INFO -  Lote procesado: 90000/341265
+2026-12-12 23:50:21,395 - INFO - Executing sync query request_id=5d3d0323-8ba1-4764-a928-dcdb312376d7
+2026-12-12 23:50:26,421 - INFO -  Lote procesado: 100000/341265
+2026-12-12 23:50:26,487 - INFO - Executing sync query request_id=ee09ab28-ff2d-4770-a3bb-44cbc2839e02
+2026-12-12 23:50:31,700 - INFO -  Lote procesado: 110000/341265
+2026-12-12 23:50:31,764 - INFO - Executing sync query request_id=4ce4e801-ef80-4b09-acbb-c04e9ab04a0d
+2026-12-12 23:50:36,701 - INFO -  Lote procesado: 120000/341265
+2026-12-12 23:50:36,766 - INFO - Executing sync query request_id=06768de3-ef88-41a2-9eaa-67c6ffefcd7a
+2026-12-12 23:50:41,401 - INFO -  Lote procesado: 130000/341265
+2026-12-12 23:50:41,468 - INFO - Executing sync query request_id=8e0176cb-9505-45ff-be7c-e67022f42e4e
+2026-12-12 23:50:47,787 - INFO -  Lote procesado: 140000/341265
+2026-12-12 23:50:47,852 - INFO - Executing sync query request_id=b1be19a4-a2f7-4220-90c5-4dc9c311b127
+2026-12-12 23:50:53,061 - INFO -  Lote procesado: 150000/341265
+2026-12-12 23:50:53,127 - INFO - Executing sync query request_id=b2a9fd37-1d48-48c0-81bc-d01e8f51eec1
+2026-12-12 23:50:57,863 - INFO -  Lote procesado: 160000/341265
+2026-12-12 23:50:57,928 - INFO - Executing sync query request_id=aa0a2187-f26b-432a-ae36-62f51f33cefc
+2026-12-12 23:51:02,915 - INFO -  Lote procesado: 170000/341265
+2026-12-12 23:51:02,980 - INFO - Executing sync query request_id=067f5082-25a3-498c-9c10-ae2b1e920a9c
+2026-12-12 23:51:08,001 - INFO -  Lote procesado: 180000/341265
+2026-12-12 23:51:08,066 - INFO - Executing sync query request_id=7f6ce29c-31a8-4734-8220-c770859c1ff2
+2026-12-12 23:51:13,083 - INFO -  Lote procesado: 190000/341265
+2026-12-12 23:51:13,148 - INFO - Executing sync query request_id=90dd189c-58cf-49f1-afa7-7c7c397b8875
+2026-12-12 23:51:18,261 - INFO -  Lote procesado: 200000/341265
+2026-12-12 23:51:18,325 - INFO - Executing sync query request_id=f3064375-792e-43eb-97ee-2fbb631dd2c1
+2026-12-12 23:51:24,664 - INFO -  Lote procesado: 210000/341265
+2026-12-12 23:51:24,729 - INFO - Executing sync query request_id=7aff9031-3202-49de-bb1b-908c195e2a1e
+2026-12-12 23:51:30,048 - INFO -  Lote procesado: 220000/341265
+2026-12-12 23:51:30,112 - INFO - Executing sync query request_id=03075748-0c39-47df-9373-565a1b2b9dd0
+2026-12-12 23:51:35,558 - INFO -  Lote procesado: 230000/341265
+2026-12-12 23:51:35,623 - INFO - Executing sync query request_id=423f1f84-a999-4fbc-b081-791cd7433537
+2026-12-12 23:51:42,144 - INFO -  Lote procesado: 240000/341265
+2026-12-12 23:51:42,208 - INFO - Executing sync query request_id=58febd68-34f6-4984-8076-9ef4c0a82ca5
+2026-12-12 23:51:49,045 - INFO -  Lote procesado: 250000/341265
+2026-12-12 23:51:49,110 - INFO - Executing sync query request_id=4bef4dcc-270f-4ee0-91ba-4b3e59dde5c4
+2026-12-12 23:51:54,430 - INFO -  Lote procesado: 260000/341265
+2026-12-12 23:51:54,495 - INFO - Executing sync query request_id=e01ddff7-aad9-4f91-b89e-0d010a67d1ca
+2026-12-12 23:51:59,599 - INFO -  Lote procesado: 270000/341265
+2026-12-12 23:51:59,664 - INFO - Executing sync query request_id=9d52c099-ebb9-4770-94d8-7c9bfd4e74a0
+2026-12-12 23:52:04,520 - INFO -  Lote procesado: 280000/341265
+2026-12-12 23:52:04,586 - INFO - Executing sync query request_id=a44e54d3-4c8f-4b97-8c90-b85b5fd2481c
+2026-12-12 23:52:09,676 - INFO -  Lote procesado: 290000/341265
+2026-12-12 23:52:09,742 - INFO - Executing sync query request_id=1dca73ed-f41e-4cb1-a99a-40eb420b2781
+2026-12-12 23:52:15,120 - INFO -  Lote procesado: 300000/341265
+2026-12-12 23:52:15,188 - INFO - Executing sync query request_id=e3221565-a656-47f8-871c-032d758945ba
+2026-12-12 23:52:20,594 - INFO -  Lote procesado: 310000/341265
+2026-12-12 23:52:20,660 - INFO - Executing sync query request_id=63535c85-607c-496d-aeb4-bbeaf5318262
+2026-12-12 23:52:26,019 - INFO -  Lote procesado: 320000/341265
+2026-12-12 23:52:26,085 - INFO - Executing sync query request_id=236718fa-eb3c-452a-a2a5-efd077e0edc6
+2026-12-12 23:52:30,967 - INFO -  Lote procesado: 330000/341265
+2026-12-12 23:52:31,032 - INFO - Executing sync query request_id=a6cf504e-5f06-4931-b09a-4e93d18735ab
+2026-12-12 23:52:38,878 - INFO -  Lote procesado: 340000/341265
+2026-12-12 23:52:38,888 - INFO - Executing sync query request_id=4dc6dc13-1d5e-4381-9b20-991b96804e16
+2026-12-12 23:52:40,076 - INFO -  Lote procesado: 341265/341265
+2026-12-12 23:52:40,077 - INFO - Executing sync query request_id=89813968-1e94-4e91-b7bc-cf72730dd6a6
+2026-12-12 23:52:42,550 - INFO -  DIM_CUSTOMER: 341265 clientes procesados.
+2026-12-12 23:52:42,550 - INFO -  Cargando DIM_DRIVER...
+2026-12-12 23:52:42,557 - INFO - Executing sync query request_id=e495c3fa-eb3b-4c73-8bf9-d87f19c9ed27
+2026-12-12 23:52:42,929 - INFO - Executing sync query request_id=f6fd054c-7cf2-457e-b040-ac20630f480e
+2026-12-12 23:52:43,645 - INFO -  Lote procesado: 400/400
+2026-12-12 23:52:43,646 - INFO - Executing sync query request_id=6ea5ed45-09f4-4389-8454-60c9d4797ed1
+2026-12-12 23:52:44,571 - INFO - Executing sync query request_id=53a3b0a8-3681-4fa0-b0af-f73835706383
+2026-12-12 23:52:45,188 - INFO -  DIM_DRIVER: 400 conductores procesados.
+2026-12-12 23:52:45,188 - INFO -  Cargando DIM_ROUTE...
+2026-12-12 23:52:45,193 - INFO - Executing sync query request_id=3c763f64-15fa-411f-acd5-a7b22a1b3231
+2026-12-12 23:52:45,582 - INFO - Executing sync query request_id=63f83455-5293-405b-b4af-9acf32b96e9e
+2026-12-12 23:52:46,047 - INFO -  Lote procesado: 50/50
+2026-12-12 23:52:46,048 - INFO - Executing sync query request_id=953e7558-a63a-4d9e-b9fe-3cc804f1d7b1
+2026-12-12 23:52:46,734 - INFO -  DIM_ROUTE: 50 rutas procesadas.
+2026-12-12 23:52:46,735 - INFO -  Cargando DIM_VEHICLE...
+2026-12-12 23:52:46,742 - INFO - Executing sync query request_id=8005de1d-1448-42b4-a726-ae7161d2b884
+2026-12-12 23:52:47,158 - INFO - Executing sync query request_id=d499bdc6-d779-4f92-a9e8-eb8cbfbc021b
+2026-12-12 23:52:47,740 - INFO -  Lote procesado: 200/200
+2026-12-12 23:52:47,741 - INFO - Executing sync query request_id=38333daa-12cb-4dfe-ad12-85dd40d66fa9
+2026-12-12 23:52:48,276 - INFO - Executing sync query request_id=2bcc9b2b-6e5d-481e-84f2-7c36398fcdc9
+2026-12-12 23:52:48,852 - INFO -  DIM_VEHICLE: 200 vehículos procesados.
+2026-12-12 23:52:48,852 - INFO -  Cargando DIM_DATE...
+2026-12-12 23:52:48,972 - INFO - Executing sync query request_id=1f12ced9-d2a0-407d-a545-f9bd3e6d5dba
+2026-12-12 23:52:49,300 - INFO - Executing sync query request_id=58e59845-39ea-4b22-83c5-836e76b3f632
+2026-12-12 23:52:50,371 - INFO -  Lote procesado: 732/732
+2026-12-12 23:52:50,372 - INFO - Executing sync query request_id=80d4c374-9a8f-4304-af25-8a160ed01b3e
+2026-12-12 23:52:51,163 - INFO -  DIM_DATE: 732 fechas procesadas.
+2026-12-12 23:52:51,163 - INFO -  Cargando DIM_TIME...
+2026-12-12 23:52:52,529 - INFO - Executing sync query request_id=c34aa488-10de-46c3-a96f-3987a6f76563
+2026-12-12 23:52:52,928 - INFO - Executing sync query request_id=75565333-a49d-412b-8148-5c896e1ea637
+2026-12-12 23:52:53,865 - INFO -  Lote procesado: 948/948
+2026-12-12 23:52:53,866 - INFO - Executing sync query request_id=3867cb21-0f43-45c6-b829-80087c9624d2
+2026-12-12 23:52:54,487 - INFO -  DIM_TIME: 948 horarios procesados.
+2026-12-12 23:52:54,488 - INFO - Executing sync query request_id=d6284add-23f9-4a4c-9f83-88dc247ba133
+2026-12-12 23:52:54,654 - INFO -  Las seis dimensiones fueron procesadas correctamente.
+2026-12-12 23:52:54,699 - INFO - Carga de dimensiones finalizada correctamente.
+2026-12-12 23:52:54,717 - INFO - Closing connection
+2026-12-12 23:52:54,717 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-12 23:52:54,858 - INFO - Initiating session logout
+2026-12-12 23:52:55,012 - INFO - Session logout completed successfully
+2026-12-12 23:52:55,012 - INFO - Logout completed successfully
+2026-12-12 23:52:55,012 - INFO - Connection closed successfully
+2026-12-12 23:59:32,089 - INFO - Iniciando prueba de dimensiones...
+2026-12-12 23:59:32,127 - INFO -  Conectado a PostgreSQL
+2026-12-12 23:59:32,130 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-12 23:59:32,130 - INFO - building a new HTTP client proxy_mode=env
+2026-12-12 23:59:32,134 - INFO - Starting Snowflake login process
+2026-12-12 23:59:32,134 - INFO - Making Snowflake login request login_url=https://OBIEBSR-LC24442.snowflakecomputing.com/session/v1/login-request
+2026-12-12 23:59:34,437 - INFO - Snowflake login completed successfully session_id=6586249397 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-12 23:59:34,448 - INFO -  Conectado a Snowflake
+2026-12-12 23:59:34,449 - INFO -  Iniciando carga de las seis dimensiones...
+2026-12-12 23:59:34,449 - INFO -  Cargando DIM_CUSTOMER...
+2026-12-12 23:59:35,274 - INFO - Executing sync query request_id=ef166735-d50a-450a-9bd2-587d467d6598
+2026-12-12 23:59:35,932 - INFO - Executing sync query request_id=e9ade3cc-7b79-4f9b-8ed4-6c77faf0f4db
+2026-12-12 23:59:44,879 - INFO -  Lote procesado: 10000/341265
+2026-12-12 23:59:44,945 - INFO - Executing sync query request_id=c8146cb7-958f-4818-9df0-57f702633d5a
+2026-12-12 23:59:50,182 - INFO -  Lote procesado: 20000/341265
+2026-12-12 23:59:50,246 - INFO - Executing sync query request_id=b19570e8-484b-418b-94c3-b370402ccd1d
+2026-12-12 23:59:55,386 - INFO -  Lote procesado: 30000/341265
+2026-12-12 23:59:55,453 - INFO - Executing sync query request_id=64350d35-fa51-4fd3-a12d-d16f29b685f7
+2026-12-13 00:00:00,521 - INFO -  Lote procesado: 40000/341265
+2026-12-13 00:00:00,591 - INFO - Executing sync query request_id=6b180cd6-99d2-4b3a-baed-0a7b4321981b
+2026-12-13 00:00:06,719 - INFO -  Lote procesado: 50000/341265
+2026-12-13 00:00:06,789 - INFO - Executing sync query request_id=56093484-fdaf-4f53-aa26-3c5f44956379
+2026-12-13 00:00:13,241 - INFO -  Lote procesado: 60000/341265
+2026-12-13 00:00:13,314 - INFO - Executing sync query request_id=9d46cf3f-d7f7-4f75-ab7e-e89525b1248c
+2026-12-13 00:00:19,531 - INFO -  Lote procesado: 70000/341265
+2026-12-13 00:00:19,596 - INFO - Executing sync query request_id=0d482f91-b3d4-4623-a4ec-43f89e4bad0e
+2026-12-13 00:00:27,874 - INFO -  Lote procesado: 80000/341265
+2026-12-13 00:00:27,939 - INFO - Executing sync query request_id=7eae16e3-02cc-4feb-b162-0507c855efad
+2026-12-13 00:00:33,164 - INFO -  Lote procesado: 90000/341265
+2026-12-13 00:00:33,228 - INFO - Executing sync query request_id=813d008e-3643-496d-a71b-a512a39b95ea
+2026-12-13 00:00:39,851 - INFO -  Lote procesado: 100000/341265
+2026-12-13 00:00:39,918 - INFO - Executing sync query request_id=70f6831a-d25e-46d5-b6e2-b44ca2dc229b
+2026-12-13 00:00:47,131 - INFO -  Lote procesado: 110000/341265
+2026-12-13 00:00:47,195 - INFO - Executing sync query request_id=d9bd48b0-b0c8-4dbe-b65f-385496b644c4
+2026-12-13 00:00:53,822 - INFO -  Lote procesado: 120000/341265
+2026-12-13 00:00:53,887 - INFO - Executing sync query request_id=e925e8a4-01e1-4155-bd20-beddf8866689
+2026-12-13 00:01:00,008 - INFO -  Lote procesado: 130000/341265
+2026-12-13 00:01:00,078 - INFO - Executing sync query request_id=6a149d53-7f0b-4562-88cf-8e56d78fb927
+2026-12-13 00:01:06,217 - INFO -  Lote procesado: 140000/341265
+2026-12-13 00:01:06,285 - INFO - Executing sync query request_id=87e348a3-6704-40ac-bf20-b0f04929f1d2
+2026-12-13 00:01:12,060 - INFO -  Lote procesado: 150000/341265
+2026-12-13 00:01:12,126 - INFO - Executing sync query request_id=d4051a83-3a08-47f5-9ac6-7b5f4c05508a
+2026-12-13 00:01:18,706 - INFO -  Lote procesado: 160000/341265
+2026-12-13 00:01:18,772 - INFO - Executing sync query request_id=8e494930-1102-4358-8be6-329618d02d19
+2026-12-13 00:01:25,456 - INFO -  Lote procesado: 170000/341265
+2026-12-13 00:01:25,522 - INFO - Executing sync query request_id=d60efb49-f0c6-49ed-96c7-acbebda8815e
+2026-12-13 00:01:31,803 - INFO -  Lote procesado: 180000/341265
+2026-12-13 00:01:31,868 - INFO - Executing sync query request_id=45e511ff-8788-413c-b32c-fca794b1134c
+2026-12-13 00:01:38,357 - INFO -  Lote procesado: 190000/341265
+2026-12-13 00:01:38,422 - INFO - Executing sync query request_id=2605d27a-b4d9-4aa6-a86c-99f8a7746691
+2026-12-13 00:01:44,516 - INFO -  Lote procesado: 200000/341265
+2026-12-13 00:01:44,588 - INFO - Executing sync query request_id=d3ed8f7c-2900-4d32-8b8d-ddb8e9b7ff82
+2026-12-13 00:01:51,484 - INFO -  Lote procesado: 210000/341265
+2026-12-13 00:01:51,550 - INFO - Executing sync query request_id=5215ea76-4916-4342-98c9-867cb47041a0
+2026-12-13 00:01:57,581 - INFO -  Lote procesado: 220000/341265
+2026-12-13 00:01:57,646 - INFO - Executing sync query request_id=ba1dcc8c-53b6-440f-904a-816d2a22d717
+2026-12-13 00:02:03,346 - INFO -  Lote procesado: 230000/341265
+2026-12-13 00:02:03,413 - INFO - Executing sync query request_id=7182736c-fe2a-4bc5-81d6-f04232b761eb
+2026-12-13 00:02:09,303 - INFO -  Lote procesado: 240000/341265
+2026-12-13 00:02:09,385 - INFO - Executing sync query request_id=02c034ad-033e-40a2-8633-4742105c989b
+2026-12-13 00:02:18,683 - INFO -  Lote procesado: 250000/341265
+2026-12-13 00:02:18,749 - INFO - Executing sync query request_id=343a7057-fd04-400e-b0e8-a4dbfff45ca2
+2026-12-13 00:02:24,199 - INFO -  Lote procesado: 260000/341265
+2026-12-13 00:02:24,264 - INFO - Executing sync query request_id=517fb589-62bd-4203-950a-73003f398efb
+2026-12-13 00:02:29,977 - INFO -  Lote procesado: 270000/341265
+2026-12-13 00:02:30,044 - INFO - Executing sync query request_id=7b8dd073-4a03-44a4-b0de-37f3fd86b63e
+2026-12-13 00:02:38,026 - INFO -  Lote procesado: 280000/341265
+2026-12-13 00:02:38,096 - INFO - Executing sync query request_id=e3c5334d-a090-447d-9844-9dd503f22a67
+2026-12-13 00:02:46,801 - INFO -  Lote procesado: 290000/341265
+2026-12-13 00:02:46,867 - INFO - Executing sync query request_id=35c8efc4-1b48-4017-9086-f261cc15114e
+2026-12-13 00:02:53,158 - INFO -  Lote procesado: 300000/341265
+2026-12-13 00:02:53,224 - INFO - Executing sync query request_id=f4833767-5d5f-482b-bcae-1b928c393652
+2026-12-13 00:02:59,000 - INFO -  Lote procesado: 310000/341265
+2026-12-13 00:02:59,065 - INFO - Executing sync query request_id=62f46b60-d4ba-46b7-9d46-8b13b0976211
+2026-12-13 00:03:05,030 - INFO -  Lote procesado: 320000/341265
+2026-12-13 00:03:05,095 - INFO - Executing sync query request_id=77d8905e-639e-4f48-8c0f-61adf89bb474
+2026-12-13 00:03:13,506 - INFO -  Lote procesado: 330000/341265
+2026-12-13 00:03:13,574 - INFO - Executing sync query request_id=e36ea919-5315-4a5b-b5e2-01d9b104ee09
+2026-12-13 00:03:19,906 - INFO -  Lote procesado: 340000/341265
+2026-12-13 00:03:19,915 - INFO - Executing sync query request_id=0a9e44c3-34b0-455c-b0d5-b6e0d8737372
+2026-12-13 00:03:20,934 - INFO -  Lote procesado: 341265/341265
+2026-12-13 00:03:20,935 - INFO - Executing sync query request_id=8c9368b6-dacf-4310-8d75-fa4d87dc23d3
+2026-12-13 00:03:23,335 - INFO -  DIM_CUSTOMER: 341265 clientes procesados.
+2026-12-13 00:03:23,335 - INFO -  Cargando DIM_DRIVER...
+2026-12-13 00:03:23,343 - INFO - Executing sync query request_id=54b2f3fd-c98e-4368-b049-d45c4cfc0168
+2026-12-13 00:03:23,697 - INFO - Executing sync query request_id=6d2e312e-2c77-447c-b5cc-2817b5e7f08d
+2026-12-13 00:03:24,339 - INFO -  Lote procesado: 400/400
+2026-12-13 00:03:24,340 - INFO - Executing sync query request_id=5bfbc9b0-5535-422c-a61a-d523917d52d7
+2026-12-13 00:03:24,982 - INFO - Executing sync query request_id=df0ef65d-a390-4959-9fc6-a623d886825d
+2026-12-13 00:03:25,552 - INFO -  DIM_DRIVER: 400 conductores procesados.
+2026-12-13 00:03:25,552 - INFO -  Cargando DIM_ROUTE...
+2026-12-13 00:03:25,557 - INFO - Executing sync query request_id=0b1f091f-6ee8-4a14-92e1-8ce70c3f2779
+2026-12-13 00:03:25,981 - INFO - Executing sync query request_id=d5bb5826-6c66-4907-8fc9-a8dff71f756b
+2026-12-13 00:03:26,485 - INFO -  Lote procesado: 50/50
+2026-12-13 00:03:26,486 - INFO - Executing sync query request_id=fa69c406-5b16-4b3d-bb65-3e49f9b76f57
+2026-12-13 00:03:27,910 - INFO -  DIM_ROUTE: 50 rutas procesadas.
+2026-12-13 00:03:27,910 - INFO -  Cargando DIM_VEHICLE...
+2026-12-13 00:03:27,919 - INFO - Executing sync query request_id=1b082abc-80d1-42a7-9d49-6044f8cb731b
+2026-12-13 00:03:28,375 - INFO - Executing sync query request_id=ba240ece-4346-433f-b2af-90569b2436bb
+2026-12-13 00:03:29,941 - INFO -  Lote procesado: 200/200
+2026-12-13 00:03:29,942 - INFO - Executing sync query request_id=46a99f5b-8971-43ac-bde3-69e1297954ed
+2026-12-13 00:03:30,649 - INFO - Executing sync query request_id=d8d5d905-045e-4ec0-b559-840f5901817f
+2026-12-13 00:03:31,871 - INFO -  DIM_VEHICLE: 200 vehículos procesados.
+2026-12-13 00:03:31,871 - INFO -  Cargando DIM_DATE...
+2026-12-13 00:03:31,990 - INFO - Executing sync query request_id=de4e66e1-9c49-49e0-8d0c-00ca16a7338a
+2026-12-13 00:03:32,782 - INFO - Executing sync query request_id=269696fd-eb6c-4d83-b9b1-be77b1428f13
+2026-12-13 00:03:34,388 - INFO -  Lote procesado: 732/732
+2026-12-13 00:03:34,388 - INFO - Executing sync query request_id=02cf72e0-2de9-450d-a5f9-ebf670398437
+2026-12-13 00:03:35,651 - INFO -  DIM_DATE: 732 fechas procesadas.
+2026-12-13 00:03:35,651 - INFO -  Cargando DIM_TIME...
+2026-12-13 00:03:37,046 - INFO - Executing sync query request_id=830a82a6-b45f-49c5-8a50-b594e3360006
+2026-12-13 00:03:37,664 - INFO - Executing sync query request_id=a1150b6e-e188-46be-b3b1-77139120df25
+2026-12-13 00:03:39,745 - INFO -  Lote procesado: 948/948
+2026-12-13 00:03:39,746 - INFO - Executing sync query request_id=1791464a-42fb-4c08-a050-be8c5479e97d
+2026-12-13 00:03:40,527 - INFO -  DIM_TIME: 948 horarios procesados.
+2026-12-13 00:03:40,528 - INFO - Executing sync query request_id=d3ab614b-c82e-4c24-8687-8feb90502235
+2026-12-13 00:03:40,692 - INFO -  Las seis dimensiones fueron procesadas correctamente.
+2026-12-13 00:03:40,745 - INFO - Carga de dimensiones finalizada correctamente.
+2026-12-13 00:03:40,759 - INFO - Closing connection
+2026-12-13 00:03:40,759 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-13 00:03:40,924 - INFO - Initiating session logout
+2026-12-13 00:03:41,112 - INFO - Session logout completed successfully
+2026-12-13 00:03:41,113 - INFO - Logout completed successfully
+2026-12-13 00:03:41,113 - INFO - Connection closed successfully
+2026-12-13 00:58:57,251 - INFO - Iniciando prueba de extracción y transformación...
+2026-12-13 00:58:57,289 - INFO -  Conectado a PostgreSQL
+2026-12-13 00:58:57,292 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-13 00:58:57,292 - INFO - building a new HTTP client proxy_mode=env
+2026-12-13 00:58:57,297 - INFO - Starting Snowflake login process
+2026-12-13 00:58:57,297 - INFO - Making Snowflake login request login_url=https://OBIEBSR-LC24442.snowflakecomputing.com/session/v1/login-request
+2026-12-13 00:58:59,919 - INFO - Snowflake login completed successfully session_id=6586249401 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-13 00:58:59,932 - INFO -  Conectado a Snowflake
+2026-12-13 00:58:59,932 - INFO -  Iniciando extracción de datos...
+2026-12-13 00:59:00,174 - INFO - Extraídos 4503 registros
+2026-12-13 00:59:00,174 - INFO - Iniciando transformación de datos...
+2026-12-13 00:59:00,204 - INFO - Transformados 4503 registros correctamente
+2026-12-13 00:59:00,219 - INFO - Prueba de extracción y transformación finalizada.
+2026-12-13 00:59:00,232 - INFO - Closing connection
+2026-12-13 00:59:00,232 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-13 00:59:00,442 - INFO - Initiating session logout
+2026-12-13 00:59:00,604 - INFO - Session logout completed successfully
+2026-12-13 00:59:00,604 - INFO - Logout completed successfully
+2026-12-13 00:59:00,604 - INFO - Connection closed successfully
+2026-12-13 01:03:39,957 - INFO - Iniciando prueba de extracción y transformación...
+2026-12-13 01:03:39,994 - INFO -  Conectado a PostgreSQL
+2026-12-13 01:03:39,998 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-13 01:03:39,998 - INFO - building a new HTTP client proxy_mode=env
+2026-12-13 01:03:40,002 - INFO - Starting Snowflake login process
+2026-12-13 01:03:40,002 - INFO - Making Snowflake login request login_url=https://OBIEBSR-LC24442.snowflakecomputing.com/session/v1/login-request
+2026-12-13 01:03:42,334 - INFO - Snowflake login completed successfully session_id=6586249405 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-13 01:03:42,348 - INFO -  Conectado a Snowflake
+2026-12-13 01:03:42,348 - INFO -  Iniciando extracción de datos...
+2026-12-13 01:03:42,568 - INFO - Extraídos 4503 registros
+2026-12-13 01:03:42,568 - INFO - Iniciando transformación de datos...
+2026-12-13 01:03:42,581 - INFO - Transformados 4503 registros correctamente
+2026-12-13 01:03:42,586 - INFO - Prueba de extracción y transformación finalizada.
+2026-12-13 01:03:42,600 - INFO - Closing connection
+2026-12-13 01:03:42,600 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-13 01:03:42,764 - INFO - Initiating session logout
+2026-12-13 01:03:42,926 - INFO - Session logout completed successfully
+2026-12-13 01:03:42,926 - INFO - Logout completed successfully
+2026-12-13 01:03:42,926 - INFO - Connection closed successfully
+2026-12-13 08:33:35,774 - INFO - Iniciando prueba de extracción y transformación...
+2026-12-13 08:33:35,945 - INFO -  Conectado a PostgreSQL
+2026-12-13 08:33:35,974 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-13 08:33:35,975 - INFO - building a new HTTP client proxy_mode=env
+2026-12-13 08:33:35,987 - INFO - Starting Snowflake login process
+2026-12-13 08:33:35,989 - INFO - Making Snowflake login request login_url=https://OBIEBSR-LC24442.snowflakecomputing.com/session/v1/login-request
+2026-12-13 08:33:38,638 - INFO - Snowflake login completed successfully session_id=6586298465 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-13 08:33:38,659 - INFO -  Conectado a Snowflake
+2026-12-13 08:33:38,660 - INFO - Iniciando extracción de datos...
+2026-12-13 08:33:38,660 - INFO - Extracción histórica: 2026-12-05 hasta 2026-12-06
+2026-12-13 08:33:38,827 - INFO - Extraídos 542 registros
+2026-12-13 08:33:38,827 - INFO - Iniciando transformación de datos...
+2026-12-13 08:33:38,849 - INFO - Transformados 542 registros correctamente
+2026-12-13 08:33:38,857 - INFO - Prueba de extracción y transformación finalizada.
+2026-12-13 08:33:38,857 - INFO - Conexión PostgreSQL cerrada.
+2026-12-13 08:33:38,860 - INFO - Closing connection
+2026-12-13 08:33:38,860 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-13 08:33:39,009 - INFO - Initiating session logout
+2026-12-13 08:33:39,154 - INFO - Session logout completed successfully
+2026-12-13 08:33:39,154 - INFO - Logout completed successfully
+2026-12-13 08:33:39,155 - INFO - Connection closed successfully
+2026-12-13 08:33:39,156 - INFO - Conexión Snowflake cerrada.
+2026-12-13 08:36:52,563 - INFO - Iniciando prueba de extracción y transformación...
+2026-12-13 08:36:52,602 - INFO -  Conectado a PostgreSQL
+2026-12-13 08:36:52,605 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-13 08:36:52,605 - INFO - building a new HTTP client proxy_mode=env
+2026-12-13 08:36:52,610 - INFO - Starting Snowflake login process
+2026-12-13 08:36:52,610 - INFO - Making Snowflake login request login_url=https://OBIEBSR-LC24442.snowflakecomputing.com/session/v1/login-request
+2026-12-13 08:36:55,003 - INFO - Snowflake login completed successfully session_id=431635623407642 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-13 08:36:55,015 - INFO -  Conectado a Snowflake
+2026-12-13 08:36:55,015 - INFO - Iniciando extracción de datos...
+2026-12-13 08:36:55,015 - INFO - Extracción histórica: 2026-12-05 hasta 2026-12-06
+2026-12-13 08:36:55,171 - INFO - Extraídos 542 registros
+2026-12-13 08:36:55,171 - INFO - Iniciando transformación de datos...
+2026-12-13 08:36:55,178 - INFO - Transformados 542 registros correctamente
+2026-12-13 08:36:55,183 - INFO - Prueba de extracción y transformación finalizada.
+2026-12-13 08:36:55,183 - INFO - Conexión PostgreSQL cerrada.
+2026-12-13 08:36:55,184 - INFO - Closing connection
+2026-12-13 08:36:55,185 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-13 08:36:55,346 - INFO - Initiating session logout
+2026-12-13 08:36:55,494 - INFO - Session logout completed successfully
+2026-12-13 08:36:55,494 - INFO - Logout completed successfully
+2026-12-13 08:36:55,494 - INFO - Connection closed successfully
+2026-12-13 08:36:55,495 - INFO - Conexión Snowflake cerrada.
+2026-12-13 08:41:30,985 - INFO - Iniciando prueba de extracción y transformación...
+2026-12-13 08:41:31,123 - INFO -  Conectado a PostgreSQL
+2026-12-13 08:41:31,127 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-13 08:41:31,127 - INFO - building a new HTTP client proxy_mode=env
+2026-12-13 08:41:31,132 - INFO - Starting Snowflake login process
+2026-12-13 08:41:31,132 - INFO - Making Snowflake login request login_url=https://OBIEBSR-LC24442.snowflakecomputing.com/session/v1/login-request
+2026-12-13 08:41:33,148 - INFO - Snowflake login completed successfully session_id=6586298469 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-13 08:41:33,160 - INFO -  Conectado a Snowflake
+2026-12-13 08:41:33,160 - INFO - Iniciando extracción de datos...
+2026-12-13 08:41:33,160 - INFO - Extracción histórica: 2026-12-05 hasta 2026-12-06
+2026-12-13 08:41:33,315 - INFO - Extraídos 542 registros
+2026-12-13 08:41:33,315 - INFO - Iniciando transformación de datos...
+2026-12-13 08:41:33,321 - INFO - Transformados 542 registros correctamente
+2026-12-13 08:41:33,326 - INFO - Prueba de extracción y transformación finalizada.
+2026-12-13 08:41:33,326 - INFO - Conexión PostgreSQL cerrada.
+2026-12-13 08:41:33,327 - INFO - Closing connection
+2026-12-13 08:41:33,328 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-13 08:41:33,502 - INFO - Initiating session logout
+2026-12-13 08:41:33,687 - INFO - Session logout completed successfully
+2026-12-13 08:41:33,687 - INFO - Logout completed successfully
+2026-12-13 08:41:33,688 - INFO - Connection closed successfully
+2026-12-13 08:41:33,688 - INFO - Conexión Snowflake cerrada.
+2026-12-13 08:44:21,330 - INFO - Iniciando prueba de extracción y transformación...
+2026-12-13 08:44:21,485 - INFO -  Conectado a PostgreSQL
+2026-12-13 08:44:21,490 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-13 08:44:21,491 - INFO - building a new HTTP client proxy_mode=env
+2026-12-13 08:44:21,497 - INFO - Starting Snowflake login process
+2026-12-13 08:44:21,497 - INFO - Making Snowflake login request login_url=https://OBIEBSR-LC24442.snowflakecomputing.com/session/v1/login-request
+2026-12-13 08:44:23,614 - INFO - Snowflake login completed successfully session_id=431635623411742 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-13 08:44:23,626 - INFO -  Conectado a Snowflake
+2026-12-13 08:44:23,626 - INFO - Iniciando extracción de datos...
+2026-12-13 08:44:23,626 - INFO - Extracción histórica: 2026-12-05 hasta 2026-12-06
+2026-12-13 08:44:23,785 - INFO - Extraídos 542 registros
+2026-12-13 08:44:23,786 - INFO - Iniciando transformación de datos...
+2026-12-13 08:44:23,794 - INFO - Transformados 542 registros correctamente
+2026-12-13 08:44:23,815 - INFO - Prueba de extracción y transformación finalizada.
+2026-12-13 08:44:23,815 - INFO - Conexión PostgreSQL cerrada.
+2026-12-13 08:44:23,817 - INFO - Closing connection
+2026-12-13 08:44:23,817 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-13 08:44:23,974 - INFO - Initiating session logout
+2026-12-13 08:44:24,129 - INFO - Session logout completed successfully
+2026-12-13 08:44:24,129 - INFO - Logout completed successfully
+2026-12-13 08:44:24,130 - INFO - Connection closed successfully
+2026-12-13 08:44:24,130 - INFO - Conexión Snowflake cerrada.
+2026-12-13 08:53:35,312 - INFO - Iniciando prueba de extracción y transformación...
+2026-12-13 08:53:35,352 - INFO -  Conectado a PostgreSQL
+2026-12-13 08:53:35,355 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-13 08:53:35,355 - INFO - building a new HTTP client proxy_mode=env
+2026-12-13 08:53:35,358 - INFO - Starting Snowflake login process
+2026-12-13 08:53:35,359 - INFO - Making Snowflake login request login_url=https://OBIEBSR-LC24442.snowflakecomputing.com/session/v1/login-request
+2026-12-13 08:53:38,045 - INFO - Snowflake login completed successfully session_id=431635623411746 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-13 08:53:38,058 - INFO -  Conectado a Snowflake
+2026-12-13 08:53:38,058 - INFO - Iniciando extracción de datos...
+2026-12-13 08:53:38,058 - INFO - Extracción histórica: 2026-12-05 hasta 2026-12-06
+2026-12-13 08:53:38,209 - INFO - Extraídos 542 registros
+2026-12-13 08:53:38,232 - INFO - Iniciando transformación de datos...
+2026-12-13 08:53:38,238 - INFO - Transformados 542 registros correctamente
+2026-12-13 08:53:38,245 - INFO - Prueba de extracción y transformación finalizada.
+2026-12-13 08:53:38,245 - INFO - Conexión PostgreSQL cerrada.
+2026-12-13 08:53:38,246 - INFO - Closing connection
+2026-12-13 08:53:38,246 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-13 08:53:38,400 - INFO - Initiating session logout
+2026-12-13 08:53:38,557 - INFO - Session logout completed successfully
+2026-12-13 08:53:38,558 - INFO - Logout completed successfully
+2026-12-13 08:53:38,558 - INFO - Connection closed successfully
+2026-12-13 08:53:38,558 - INFO - Conexión Snowflake cerrada.
+2026-12-13 08:56:09,629 - INFO - Iniciando prueba de extracción y transformación...
+2026-12-13 08:56:09,663 - INFO -  Conectado a PostgreSQL
+2026-12-13 08:56:09,666 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-13 08:56:09,666 - INFO - building a new HTTP client proxy_mode=env
+2026-12-13 08:56:09,670 - INFO - Starting Snowflake login process
+2026-12-13 08:56:09,671 - INFO - Making Snowflake login request login_url=https://OBIEBSR-LC24442.snowflakecomputing.com/session/v1/login-request
+2026-12-13 08:56:11,665 - INFO - Snowflake login completed successfully session_id=6586298473 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-13 08:56:11,678 - INFO -  Conectado a Snowflake
+2026-12-13 08:56:11,678 - INFO - Iniciando extracción de datos...
+2026-12-13 08:56:11,678 - INFO - Extracción histórica: 2026-12-05 hasta 2026-12-06
+2026-12-13 08:56:11,833 - INFO - Extraídos 542 registros
+2026-12-13 08:56:11,848 - INFO - Iniciando transformación de datos...
+2026-12-13 08:56:11,855 - INFO - Transformados 542 registros correctamente
+2026-12-13 08:56:11,881 - INFO - Prueba de extracción y transformación finalizada.
+2026-12-13 08:56:11,881 - INFO - Conexión PostgreSQL cerrada.
+2026-12-13 08:56:11,882 - INFO - Closing connection
+2026-12-13 08:56:11,882 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-13 08:56:12,037 - INFO - Initiating session logout
+2026-12-13 08:56:12,192 - INFO - Session logout completed successfully
+2026-12-13 08:56:12,193 - INFO - Logout completed successfully
+2026-12-13 08:56:12,193 - INFO - Connection closed successfully
+2026-12-13 08:56:12,193 - INFO - Conexión Snowflake cerrada.
+2026-12-13 11:02:35,767 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-13 11:02:35,768 - INFO - building a new HTTP client proxy_mode=env
+2026-12-13 11:02:35,781 - INFO - Starting Snowflake login process
+2026-12-13 11:02:35,784 - INFO - Making Snowflake login request login_url=https://OBIEBSR-LC24442.snowflakecomputing.com/session/v1/login-request
+2026-12-13 11:02:37,908 - INFO - Snowflake login completed successfully session_id=6586298509 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-13 11:02:37,935 - INFO - Closing connection
+2026-12-13 11:02:37,936 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-13 11:02:38,186 - INFO - Initiating session logout
+2026-12-13 11:02:38,408 - INFO - Session logout completed successfully
+2026-12-13 11:02:38,409 - INFO - Logout completed successfully
+2026-12-13 11:02:38,409 - INFO - Connection closed successfully
+2026-12-13 11:03:21,292 - INFO -  Pipeline ETL FleetLogix iniciado
+2026-12-13 11:03:21,292 - INFO -  ETL programado para ejecutarse diariamente a las 2:00 AM
+2026-12-13 11:03:21,292 - INFO - Presiona Ctrl+C para detener
+2026-12-13 11:03:21,293 - INFO - Iniciando ETL - Batch ID: 1797177801
+2026-12-13 11:03:21,344 - INFO -  Conectado a PostgreSQL
+2026-12-13 11:03:21,351 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-13 11:03:21,353 - INFO - building a new HTTP client proxy_mode=env
+2026-12-13 11:03:21,360 - INFO - Starting Snowflake login process
+2026-12-13 11:03:21,361 - INFO - Making Snowflake login request login_url=https://OBIEBSR-LC24442.snowflakecomputing.com/session/v1/login-request
+2026-12-13 11:03:23,491 - INFO - Snowflake login completed successfully session_id=431635623411802 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-13 11:03:23,503 - INFO -  Conectado a Snowflake
+2026-12-13 11:03:23,512 - INFO - Executing sync query request_id=b20b96d2-742f-40f8-91bf-b516d37a073b
+2026-12-13 11:03:23,776 - INFO - Primera carga detectada: preparando extracción histórica completa.
+2026-12-13 11:03:23,857 - INFO - Iniciando extracción de datos...
+2026-12-13 11:03:23,857 - INFO - Extracción histórica: 2024-12-06 hasta 2026-12-07
+2026-12-13 11:03:28,935 - INFO - Extraídos 399697 registros
+2026-12-13 11:03:28,936 - INFO - Iniciando transformación de datos...
+2026-12-13 11:03:30,430 - INFO - Transformados 399697 de 399697 registros (0 rechazados por calidad)
+2026-12-13 11:03:30,431 - INFO -  Iniciando carga de las seis dimensiones...
+2026-12-13 11:03:30,431 - INFO -  Cargando DIM_CUSTOMER...
+2026-12-13 11:03:31,199 - INFO - Executing sync query request_id=4922a1e0-f338-4bfa-afb9-86915422139b
+2026-12-13 11:03:32,141 - INFO - Executing sync query request_id=a9c48680-0427-4e88-9536-11f80f24726a
+2026-12-13 11:03:38,561 - INFO -  Lote procesado: 10000/341265
+2026-12-13 11:03:38,625 - INFO - Executing sync query request_id=b58994e9-35b4-4a52-be04-09a548e9e047
+2026-12-13 11:03:44,243 - INFO -  Lote procesado: 20000/341265
+2026-12-13 11:03:44,309 - INFO - Executing sync query request_id=99ba4c8d-360f-426a-bc2e-ee3f0ede3a25
+2026-12-13 11:03:49,830 - INFO -  Lote procesado: 30000/341265
+2026-12-13 11:03:49,896 - INFO - Executing sync query request_id=b10096eb-bb1d-470c-91b9-d0d67be5dbce
+2026-12-13 11:03:55,315 - INFO -  Lote procesado: 40000/341265
+2026-12-13 11:03:55,380 - INFO - Executing sync query request_id=94c22ecb-0c60-488d-b4d7-e1b5538f5e19
+2026-12-13 11:04:01,293 - INFO -  Lote procesado: 50000/341265
+2026-12-13 11:04:01,363 - INFO - Executing sync query request_id=be03cf78-1ac8-49f9-9ca2-a59383f1b814
+2026-12-13 11:04:06,361 - INFO -  Lote procesado: 60000/341265
+2026-12-13 11:04:06,428 - INFO - Executing sync query request_id=b5ff88be-855c-4919-a8d6-7a3faae751c1
+2026-12-13 11:04:12,015 - INFO -  Lote procesado: 70000/341265
+2026-12-13 11:04:12,083 - INFO - Executing sync query request_id=8d1ea0c0-c4db-421c-a5b2-b139e6c5e4e5
+2026-12-13 11:04:17,654 - INFO -  Lote procesado: 80000/341265
+2026-12-13 11:04:17,723 - INFO - Executing sync query request_id=56e8ee4d-4cbe-4809-aad1-75a568080a25
+2026-12-13 11:04:23,152 - INFO -  Lote procesado: 90000/341265
+2026-12-13 11:04:23,218 - INFO - Executing sync query request_id=7208eca7-16f3-4c61-bc3f-0cdd4096ff0a
+2026-12-13 11:04:28,466 - INFO -  Lote procesado: 100000/341265
+2026-12-13 11:04:28,530 - INFO - Executing sync query request_id=c18d412e-2943-4701-a95b-c5b93562fdaf
+2026-12-13 11:04:33,666 - INFO -  Lote procesado: 110000/341265
+2026-12-13 11:04:33,746 - INFO - Executing sync query request_id=a8fcbb9e-88b1-4115-b4bb-5b7989ce7cd5
+2026-12-13 11:04:39,255 - INFO -  Lote procesado: 120000/341265
+2026-12-13 11:04:39,324 - INFO - Executing sync query request_id=f634c651-9308-40ce-9187-b086f9bcc0a4
+2026-12-13 11:04:44,528 - INFO -  Lote procesado: 130000/341265
+2026-12-13 11:04:44,595 - INFO - Executing sync query request_id=6d96c904-c9eb-4317-9c75-af331af88a01
+2026-12-13 11:04:49,664 - INFO -  Lote procesado: 140000/341265
+2026-12-13 11:04:49,730 - INFO - Executing sync query request_id=135efba5-427d-41b7-a998-a956764134a1
+2026-12-13 11:04:56,238 - INFO -  Lote procesado: 150000/341265
+2026-12-13 11:04:56,304 - INFO - Executing sync query request_id=728322fc-7bcc-41be-9c58-35a784dd0772
+2026-12-13 11:05:01,437 - INFO -  Lote procesado: 160000/341265
+2026-12-13 11:05:01,504 - INFO - Executing sync query request_id=cfc02416-f81a-4d10-b67d-b028f2accbec
+2026-12-13 11:05:08,517 - INFO -  Lote procesado: 170000/341265
+2026-12-13 11:05:08,588 - INFO - Executing sync query request_id=1caea7f2-fcbc-4aec-a761-b8c558e28c0a
+2026-12-13 11:05:14,233 - INFO -  Lote procesado: 180000/341265
+2026-12-13 11:05:14,300 - INFO - Executing sync query request_id=c829fd9f-2385-45e1-92fe-9351aa0c5d11
+2026-12-13 11:05:19,869 - INFO -  Lote procesado: 190000/341265
+2026-12-13 11:05:19,938 - INFO - Executing sync query request_id=2b15a856-0a1a-4798-8427-b9e1ea29dc3c
+2026-12-13 11:05:25,208 - INFO -  Lote procesado: 200000/341265
+2026-12-13 11:05:25,275 - INFO - Executing sync query request_id=d96d612a-3b4d-4f95-af28-fb2ef5ade473
+2026-12-13 11:05:30,558 - INFO -  Lote procesado: 210000/341265
+2026-12-13 11:05:30,626 - INFO - Executing sync query request_id=9e3d1326-cd86-4a7b-b94d-ee14287cf646
+2026-12-13 11:05:35,774 - INFO -  Lote procesado: 220000/341265
+2026-12-13 11:05:35,840 - INFO - Executing sync query request_id=ec42f407-5803-4ec0-a68b-d21c434a6607
+2026-12-13 11:05:41,459 - INFO -  Lote procesado: 230000/341265
+2026-12-13 11:05:41,528 - INFO - Executing sync query request_id=c51a9bfb-4222-466a-b372-8a895b575690
+2026-12-13 11:05:47,233 - INFO -  Lote procesado: 240000/341265
+2026-12-13 11:05:47,299 - INFO - Executing sync query request_id=af43f343-3c16-49ba-a2e5-a0f12d36eef1
+2026-12-13 11:05:52,805 - INFO -  Lote procesado: 250000/341265
+2026-12-13 11:05:52,889 - INFO - Executing sync query request_id=8e25f680-d60c-4231-96fa-c20acd7d46e3
+2026-12-13 11:05:58,101 - INFO -  Lote procesado: 260000/341265
+2026-12-13 11:05:58,168 - INFO - Executing sync query request_id=0dc14a68-980f-4bb1-a7c5-ace4c08c0dfc
+2026-12-13 11:06:03,518 - INFO -  Lote procesado: 270000/341265
+2026-12-13 11:06:03,583 - INFO - Executing sync query request_id=418b6fa7-c8e7-4ff2-97c7-2105b089125a
+2026-12-13 11:06:09,363 - INFO -  Lote procesado: 280000/341265
+2026-12-13 11:06:09,429 - INFO - Executing sync query request_id=fcf8fb09-3267-46c7-a850-c8b3e9174193
+2026-12-13 11:06:14,590 - INFO -  Lote procesado: 290000/341265
+2026-12-13 11:06:14,658 - INFO - Executing sync query request_id=eef9a76b-edbe-4655-8dfb-a974a2730fdf
+2026-12-13 11:06:19,579 - INFO -  Lote procesado: 300000/341265
+2026-12-13 11:06:19,646 - INFO - Executing sync query request_id=70118cbe-ca2d-4571-bb4e-ac1348878452
+2026-12-13 11:06:25,021 - INFO -  Lote procesado: 310000/341265
+2026-12-13 11:06:25,086 - INFO - Executing sync query request_id=85f66e32-934f-4c6f-bbcd-c7e1a8e0ece9
+2026-12-13 11:06:31,575 - INFO -  Lote procesado: 320000/341265
+2026-12-13 11:06:31,642 - INFO - Executing sync query request_id=648cb65a-83e7-4ae5-9c07-a1480c086b4c
+2026-12-13 11:06:36,635 - INFO -  Lote procesado: 330000/341265
+2026-12-13 11:06:36,702 - INFO - Executing sync query request_id=9595d89d-e7a3-4dba-b538-6868ab21d81a
+2026-12-13 11:06:41,717 - INFO -  Lote procesado: 340000/341265
+2026-12-13 11:06:41,726 - INFO - Executing sync query request_id=5b1a4b03-9c18-4919-a5f1-c336568fbe84
+2026-12-13 11:06:42,686 - INFO -  Lote procesado: 341265/341265
+2026-12-13 11:06:42,687 - INFO - Executing sync query request_id=5c6ab94b-3e10-485f-9e1e-aace69b77c6a
+2026-12-13 11:06:44,113 - INFO -  DIM_CUSTOMER: 341265 clientes procesados.
+2026-12-13 11:06:44,113 - INFO -  Cargando DIM_DRIVER...
+2026-12-13 11:06:44,134 - INFO - Executing sync query request_id=c5122e4e-bb94-475f-99ec-f8b8e82708a3
+2026-12-13 11:06:44,503 - INFO - Validación DIM_DRIVER: 400 conductores únicos.
+2026-12-13 11:06:44,510 - INFO - Executing sync query request_id=6f82d2a3-4719-4a69-a8cb-9b5de35b8416
+2026-12-13 11:06:45,172 - INFO -  Lote procesado: 400/400
+2026-12-13 11:06:45,173 - INFO - Executing sync query request_id=8df303bf-09a1-448a-9f6a-36d6dd9e0c9b
+2026-12-13 11:06:45,657 - INFO - Executing sync query request_id=a7302286-e396-40e8-9c0b-8c228bd8899f
+2026-12-13 11:06:46,375 - INFO - DIM_DRIVER: 400 conductores procesados.
+2026-12-13 11:06:46,376 - INFO -  Cargando DIM_ROUTE...
+2026-12-13 11:06:46,378 - INFO - Executing sync query request_id=81891272-ffa8-446b-adf9-711ec871b7c6
+2026-12-13 11:06:46,747 - INFO - Executing sync query request_id=22f12ea6-eecf-40bc-8f2a-efd656884273
+2026-12-13 11:06:47,272 - INFO -  Lote procesado: 50/50
+2026-12-13 11:06:47,273 - INFO - Executing sync query request_id=1b082b08-5f18-49ff-a6ae-3cb3f28d5719
+2026-12-13 11:06:48,650 - INFO -  DIM_ROUTE: 50 rutas procesadas.
+2026-12-13 11:06:48,650 - INFO -  Cargando DIM_VEHICLE...
+2026-12-13 11:06:48,659 - INFO - Executing sync query request_id=e92e95a0-eb18-40a8-9647-19423827ec93
+2026-12-13 11:06:49,038 - INFO - Executing sync query request_id=27675d22-b838-4ee7-876c-86071f064c30
+2026-12-13 11:06:49,612 - INFO -  Lote procesado: 200/200
+2026-12-13 11:06:49,618 - INFO - Executing sync query request_id=2a2f4207-f610-4795-9194-2fe7c4d21f2f
+2026-12-13 11:06:50,136 - INFO - Executing sync query request_id=32244d5a-bb6f-4fb6-98bf-333ba424d507
+2026-12-13 11:06:50,655 - INFO -  DIM_VEHICLE: 200 vehículos procesados.
+2026-12-13 11:06:50,655 - INFO -  Cargando DIM_DATE...
+2026-12-13 11:06:50,788 - INFO - Executing sync query request_id=b376c38c-efc2-4f22-970e-35fb4a10a7e0
+2026-12-13 11:06:51,144 - INFO - Executing sync query request_id=66efc436-7413-4957-9191-bb5915a4002e
+2026-12-13 11:06:52,131 - INFO -  Lote procesado: 732/732
+2026-12-13 11:06:52,132 - INFO - Executing sync query request_id=268d0f10-76db-43e4-b90d-1503756d96f5
+2026-12-13 11:06:52,773 - INFO -  DIM_DATE: 732 fechas procesadas.
+2026-12-13 11:06:52,773 - INFO -  Cargando DIM_TIME...
+2026-12-13 11:06:53,079 - INFO - Executing sync query request_id=37469625-5a54-453e-94cf-cb28ffcaa33e
+2026-12-13 11:06:53,509 - INFO - Executing sync query request_id=139135e5-7bcb-4b97-9d1b-eb5583fe7e19
+2026-12-13 11:07:02,628 - INFO -  Lote procesado: 10000/86345
+2026-12-13 11:07:02,698 - INFO - Executing sync query request_id=a3d5f4aa-7f84-467c-9421-ee6e30bfbfa4
+2026-12-13 11:07:11,755 - INFO -  Lote procesado: 20000/86345
+2026-12-13 11:07:11,824 - INFO - Executing sync query request_id=effed02b-78d8-4a90-93d9-3adbf2a46b89
+2026-12-13 11:07:21,409 - INFO -  Lote procesado: 30000/86345
+2026-12-13 11:07:21,484 - INFO - Executing sync query request_id=d82b5a14-7dc9-42f8-af81-0f2fdca3ee03
+2026-12-13 11:07:29,949 - INFO -  Lote procesado: 40000/86345
+2026-12-13 11:07:30,022 - INFO - Executing sync query request_id=1821e068-ea96-465e-92b2-89017ef0202a
+2026-12-13 11:07:39,193 - INFO -  Lote procesado: 50000/86345
+2026-12-13 11:07:39,270 - INFO - Executing sync query request_id=f7f40878-2a97-4baa-9081-2c44441df133
+2026-12-13 11:07:47,928 - INFO -  Lote procesado: 60000/86345
+2026-12-13 11:07:48,004 - INFO - Executing sync query request_id=f8e1d8d7-4d5a-4ac5-b133-076d93b1dd94
+2026-12-13 11:07:57,255 - INFO -  Lote procesado: 70000/86345
+2026-12-13 11:07:57,324 - INFO - Executing sync query request_id=83dc3b4b-c5ce-4588-8d50-27cb8b456fce
+2026-12-13 11:08:06,284 - INFO -  Lote procesado: 80000/86345
+2026-12-13 11:08:06,328 - INFO - Executing sync query request_id=a34bfc7d-2d90-42e2-aef9-5431fbf82847
+2026-12-13 11:08:12,116 - INFO -  Lote procesado: 86345/86345
+2026-12-13 11:08:12,117 - INFO - Executing sync query request_id=461e9559-f2c8-47bb-ac1b-3f8a16831ecd
+2026-12-13 11:08:13,025 - INFO -  DIM_TIME: 86345 horarios procesados.
+2026-12-13 11:08:13,026 - INFO - Executing sync query request_id=63aea669-6952-4271-8ef8-5d9c3f904a9a
+2026-12-13 11:08:13,195 - INFO -  Las seis dimensiones fueron procesadas correctamente.
+2026-12-13 11:08:13,238 - INFO - Iniciando carga de FACT_DELIVERIES...
+2026-12-13 11:08:13,239 - INFO - Consultando claves dimensionales...
+2026-12-13 11:08:13,239 - INFO - Executing sync query request_id=8d47cb92-bdb8-45f9-bcf8-130a5a4e915b
+2026-12-13 11:08:16,057 - INFO - Executing sync query request_id=dcb0515a-e5e4-41bf-a2a7-52fed63e28a3
+2026-12-13 11:08:16,328 - INFO - Executing sync query request_id=8577e8cf-c544-4688-8bd7-0f69bf627209
+2026-12-13 11:08:16,586 - INFO - Executing sync query request_id=d7d2c682-3ab0-4eed-a5f0-24f8c36f3564
+2026-12-13 11:08:16,829 - INFO - Executing sync query request_id=76dffb42-6e6d-4a41-a1ba-02ecf2876d7a
+2026-12-13 11:08:17,142 - INFO - Executing sync query request_id=cbe62783-8542-4764-a4e3-a2648f9f2ad4
+2026-12-13 11:08:18,128 - INFO - Executing sync query request_id=1240d03d-40fc-4787-b0c0-db7deef25913
+2026-12-13 11:08:36,082 - ERROR - Se encontraron 171 registros sin alguna clave dimensional.
+2026-12-13 11:08:36,082 - ERROR - Primeros registros afectados: [(7496, ['SCHEDULED_TIME_KEY']), (8016, ['SCHEDULED_TIME_KEY']), (10193, ['DELIVERED_TIME_KEY']), (11094, ['SCHEDULED_TIME_KEY']), (11718, ['SCHEDULED_TIME_KEY']), (12077, ['DELIVERED_TIME_KEY']), (12579, ['DELIVERED_TIME_KEY']), (14665, ['DELIVERED_TIME_KEY']), (14813, ['SCHEDULED_TIME_KEY']), (21105, ['DELIVERED_TIME_KEY'])]
+2026-12-13 11:08:36,083 - ERROR - Error cargando hechos: No se puede cargar FACT_DELIVERIES: hay relaciones dimensionales sin resolver.
+2026-12-13 11:08:36,083 - INFO - Executing sync query request_id=01c13a00-94eb-4748-ba91-b62a9c35efe3
+2026-12-13 11:08:36,264 - ERROR - Error fatal en ETL: No se puede cargar FACT_DELIVERIES: hay relaciones dimensionales sin resolver.
+2026-12-13 11:08:36,265 - INFO - Conexión PostgreSQL cerrada.
+2026-12-13 11:08:36,269 - INFO - Closing connection
+2026-12-13 11:08:36,270 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-13 11:08:36,420 - INFO - Initiating session logout
+2026-12-13 11:08:36,578 - INFO - Session logout completed successfully
+2026-12-13 11:08:36,579 - INFO - Logout completed successfully
+2026-12-13 11:08:36,579 - INFO - Connection closed successfully
+2026-12-13 11:08:36,581 - INFO - Conexión Snowflake cerrada.
+2026-12-13 11:17:57,230 - INFO -  Pipeline ETL FleetLogix iniciado
+2026-12-13 11:17:57,230 - INFO -  ETL programado para ejecutarse diariamente a las 2:00 AM
+2026-12-13 11:17:57,230 - INFO - Presiona Ctrl+C para detener
+2026-12-13 11:17:57,230 - INFO - Iniciando ETL - Batch ID: 1797178677
+2026-12-13 11:17:57,280 - INFO -  Conectado a PostgreSQL
+2026-12-13 11:17:57,284 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-13 11:17:57,284 - INFO - building a new HTTP client proxy_mode=env
+2026-12-13 11:17:57,289 - INFO - Starting Snowflake login process
+2026-12-13 11:17:57,289 - INFO - Making Snowflake login request login_url=https://OBIEBSR-LC24442.snowflakecomputing.com/session/v1/login-request
+2026-12-13 11:17:59,665 - INFO - Snowflake login completed successfully session_id=6586298517 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-13 11:17:59,685 - INFO -  Conectado a Snowflake
+2026-12-13 11:17:59,686 - INFO - Executing sync query request_id=b080101e-4d54-4668-9f7f-936c30ff00dd
+2026-12-13 11:17:59,905 - INFO - Primera carga detectada: preparando extracción histórica completa.
+2026-12-13 11:17:59,983 - INFO - Iniciando extracción de datos...
+2026-12-13 11:17:59,984 - INFO - Extracción histórica: 2024-12-06 hasta 2026-12-07
+2026-12-13 11:18:05,049 - INFO - Extraídos 399697 registros
+2026-12-13 11:18:05,049 - INFO - Iniciando transformación de datos...
+2026-12-13 11:18:06,434 - INFO - Transformados 399697 de 399697 registros (0 rechazados por calidad)
+2026-12-13 11:18:06,434 - INFO -  Iniciando carga de las seis dimensiones...
+2026-12-13 11:18:06,435 - INFO -  Cargando DIM_CUSTOMER...
+2026-12-13 11:18:07,201 - INFO - Executing sync query request_id=7c4e067d-cf45-4b1d-9b2d-708cf7966d35
+2026-12-13 11:18:08,167 - INFO - Executing sync query request_id=777d6b94-d09e-4128-a2ea-3132a4672457
+2026-12-13 11:18:14,243 - INFO -  Lote procesado: 10000/341265
+2026-12-13 11:18:14,308 - INFO - Executing sync query request_id=394dfd66-6910-4b8a-adc3-3bd1ed8e5492
+2026-12-13 11:18:19,166 - INFO -  Lote procesado: 20000/341265
+2026-12-13 11:18:19,232 - INFO - Executing sync query request_id=0c9ae16f-39d9-48bc-a4e5-1859fa691e0e
+2026-12-13 11:18:24,022 - INFO -  Lote procesado: 30000/341265
+2026-12-13 11:18:24,089 - INFO - Executing sync query request_id=542c8c66-51e3-4c8c-8abc-2f8ae4355b10
+2026-12-13 11:18:30,168 - INFO -  Lote procesado: 40000/341265
+2026-12-13 11:18:30,236 - INFO - Executing sync query request_id=53dc6c8e-e70e-43a9-be5f-6b8a1770d5b0
+2026-12-13 11:18:37,586 - INFO -  Lote procesado: 50000/341265
+2026-12-13 11:18:37,652 - INFO - Executing sync query request_id=78eff797-e12f-462f-b912-a5e10ac486ee
+2026-12-13 11:18:44,373 - INFO -  Lote procesado: 60000/341265
+2026-12-13 11:18:44,438 - INFO - Executing sync query request_id=67305a77-9c4b-4999-acda-0a61a8cf59be
+2026-12-13 11:18:49,995 - INFO -  Lote procesado: 70000/341265
+2026-12-13 11:18:50,060 - INFO - Executing sync query request_id=3739f579-d837-4cee-a82a-ae183b6f43d7
+2026-12-13 11:18:54,932 - INFO -  Lote procesado: 80000/341265
+2026-12-13 11:18:54,999 - INFO - Executing sync query request_id=0aa59a91-994b-410b-b1d3-14ef55c3b7c9
+2026-12-13 11:19:00,580 - INFO -  Lote procesado: 90000/341265
+2026-12-13 11:19:00,646 - INFO - Executing sync query request_id=f2f69324-3e1c-4f57-a525-08616ae8f816
+2026-12-13 11:19:05,718 - INFO -  Lote procesado: 100000/341265
+2026-12-13 11:19:05,784 - INFO - Executing sync query request_id=bd1a3243-2842-458c-bc44-a4d73f068771
+2026-12-13 11:19:10,984 - INFO -  Lote procesado: 110000/341265
+2026-12-13 11:19:11,051 - INFO - Executing sync query request_id=d69a4c6c-d8ac-44ba-b661-d831c6bfe650
+2026-12-13 11:19:16,251 - INFO -  Lote procesado: 120000/341265
+2026-12-13 11:19:16,317 - INFO - Executing sync query request_id=0660f281-68a0-479e-9f1d-e8057e2337a2
+2026-12-13 11:19:21,663 - INFO -  Lote procesado: 130000/341265
+2026-12-13 11:19:21,732 - INFO - Executing sync query request_id=a3f9f008-a4f0-44e1-b852-4b5e3ea54a1b
+2026-12-13 11:19:28,593 - INFO -  Lote procesado: 140000/341265
+2026-12-13 11:19:28,658 - INFO - Executing sync query request_id=2bf27528-5869-42c8-9389-be1892e79520
+2026-12-13 11:19:34,976 - INFO -  Lote procesado: 150000/341265
+2026-12-13 11:19:35,043 - INFO - Executing sync query request_id=9f1d6253-6eb8-47ac-9153-42360824e2a0
+2026-12-13 11:19:40,298 - INFO -  Lote procesado: 160000/341265
+2026-12-13 11:19:40,363 - INFO - Executing sync query request_id=44300c79-7999-4f8b-a79f-0c303539b7e0
+2026-12-13 11:19:45,398 - INFO -  Lote procesado: 170000/341265
+2026-12-13 11:19:45,463 - INFO - Executing sync query request_id=b0cb0288-872e-440b-8ee7-44bd5403f844
+2026-12-13 11:19:50,611 - INFO -  Lote procesado: 180000/341265
+2026-12-13 11:19:50,678 - INFO - Executing sync query request_id=66f1b3c9-37dc-4518-8290-9c85ac06ecff
+2026-12-13 11:19:55,885 - INFO -  Lote procesado: 190000/341265
+2026-12-13 11:19:55,951 - INFO - Executing sync query request_id=ca153267-584a-4dff-ab6e-80fd55a6efde
+2026-12-13 11:20:01,967 - INFO -  Lote procesado: 200000/341265
+2026-12-13 11:20:02,033 - INFO - Executing sync query request_id=9c08617b-8045-4476-a904-600afcb68d52
+2026-12-13 11:20:07,733 - INFO -  Lote procesado: 210000/341265
+2026-12-13 11:20:07,800 - INFO - Executing sync query request_id=8197f86c-daab-4c52-982c-316d1fcffa9c
+2026-12-13 11:20:13,392 - INFO -  Lote procesado: 220000/341265
+2026-12-13 11:20:13,458 - INFO - Executing sync query request_id=b0043aa4-6a64-4362-a54b-019846aa3fee
+2026-12-13 11:20:18,894 - INFO -  Lote procesado: 230000/341265
+2026-12-13 11:20:18,959 - INFO - Executing sync query request_id=4922ee1e-dca8-42a1-8659-946ea7a358c8
+2026-12-13 11:20:24,602 - INFO -  Lote procesado: 240000/341265
+2026-12-13 11:20:24,668 - INFO - Executing sync query request_id=d4bac603-1003-401b-a230-b1e2a4bb3f37
+2026-12-13 11:20:29,996 - INFO -  Lote procesado: 250000/341265
+2026-12-13 11:20:30,062 - INFO - Executing sync query request_id=616a7d4f-cbf1-4f49-8f1b-3812a60f8508
+2026-12-13 11:20:35,378 - INFO -  Lote procesado: 260000/341265
+2026-12-13 11:20:35,445 - INFO - Executing sync query request_id=a018a7c0-ba6b-4c97-8e4b-5081889f6edb
+2026-12-13 11:20:40,777 - INFO -  Lote procesado: 270000/341265
+2026-12-13 11:20:40,846 - INFO - Executing sync query request_id=cb5a0769-008e-4c23-afa4-3b39c3ec0576
+2026-12-13 11:20:46,192 - INFO -  Lote procesado: 280000/341265
+2026-12-13 11:20:46,258 - INFO - Executing sync query request_id=6fdc1842-786f-42dd-818f-a20c6e0d329f
+2026-12-13 11:20:53,677 - INFO -  Lote procesado: 290000/341265
+2026-12-13 11:20:53,741 - INFO - Executing sync query request_id=78f9cb13-4e03-4aba-83c2-bd9d54233573
+2026-12-13 11:20:58,887 - INFO -  Lote procesado: 300000/341265
+2026-12-13 11:20:58,952 - INFO - Executing sync query request_id=23e19828-d999-4245-957c-a6bc97c748e2
+2026-12-13 11:21:05,289 - INFO -  Lote procesado: 310000/341265
+2026-12-13 11:21:05,359 - INFO - Executing sync query request_id=fb8fbecb-ee88-4d82-abcd-3c6bc109bf8e
+2026-12-13 11:21:10,893 - INFO -  Lote procesado: 320000/341265
+2026-12-13 11:21:10,959 - INFO - Executing sync query request_id=cbe7dcf5-623e-42ab-8e15-35827b8ef39f
+2026-12-13 11:21:16,128 - INFO -  Lote procesado: 330000/341265
+2026-12-13 11:21:16,208 - INFO - Executing sync query request_id=0086567d-54fe-4a47-aa67-73714d9184fa
+2026-12-13 11:21:21,627 - INFO -  Lote procesado: 340000/341265
+2026-12-13 11:21:21,636 - INFO - Executing sync query request_id=96f357cb-9665-428d-8b08-7e96e7a798c8
+2026-12-13 11:21:22,594 - INFO -  Lote procesado: 341265/341265
+2026-12-13 11:21:22,594 - INFO - Executing sync query request_id=91c3dc7a-c316-48a7-b6cd-3a36e1dfc176
+2026-12-13 11:21:24,688 - INFO -  DIM_CUSTOMER: 341265 clientes procesados.
+2026-12-13 11:21:24,688 - INFO -  Cargando DIM_DRIVER...
+2026-12-13 11:21:24,693 - INFO - Executing sync query request_id=437327e8-9a9e-4fb5-8f3a-e445591abe24
+2026-12-13 11:21:25,054 - INFO - Validación DIM_DRIVER: 400 conductores únicos.
+2026-12-13 11:21:25,060 - INFO - Executing sync query request_id=726d404d-477f-48e3-af59-c8107f8e8361
+2026-12-13 11:21:25,720 - INFO -  Lote procesado: 400/400
+2026-12-13 11:21:25,721 - INFO - Executing sync query request_id=a0dad4c0-4779-434b-8805-2438a75d7d17
+2026-12-13 11:21:26,295 - INFO - Executing sync query request_id=06f742c3-976f-4e8a-947c-3bc237090c84
+2026-12-13 11:21:26,973 - INFO - DIM_DRIVER: 400 conductores procesados.
+2026-12-13 11:21:26,974 - INFO -  Cargando DIM_ROUTE...
+2026-12-13 11:21:26,976 - INFO - Executing sync query request_id=a08b8bae-9220-45a8-8f90-51028e7edda1
+2026-12-13 11:21:27,333 - INFO - Executing sync query request_id=8912aecb-5bdd-458c-86c0-415965ced7e1
+2026-12-13 11:21:27,822 - INFO -  Lote procesado: 50/50
+2026-12-13 11:21:27,823 - INFO - Executing sync query request_id=0aab82de-6af4-4af5-a6b7-72a870a145e7
+2026-12-13 11:21:28,650 - INFO -  DIM_ROUTE: 50 rutas procesadas.
+2026-12-13 11:21:28,650 - INFO -  Cargando DIM_VEHICLE...
+2026-12-13 11:21:28,655 - INFO - Executing sync query request_id=44828b68-d72e-4cb2-9e5c-8307ae286894
+2026-12-13 11:21:29,013 - INFO - Executing sync query request_id=1f92d23d-209a-4e6e-8483-d3410532c2b3
+2026-12-13 11:21:29,589 - INFO -  Lote procesado: 200/200
+2026-12-13 11:21:29,590 - INFO - Executing sync query request_id=d957afe8-0c44-46d7-9a17-a95131fb4780
+2026-12-13 11:21:30,098 - INFO - Executing sync query request_id=8f3183d3-3f17-4a95-88a9-51084fcf6fc6
+2026-12-13 11:21:30,709 - INFO -  DIM_VEHICLE: 200 vehículos procesados.
+2026-12-13 11:21:30,709 - INFO -  Cargando DIM_DATE...
+2026-12-13 11:21:30,844 - INFO - Executing sync query request_id=fcbba1dd-81ef-40ad-b93b-599b483269aa
+2026-12-13 11:21:31,218 - INFO - Executing sync query request_id=8533ee62-5637-4f4e-841e-ea2f9378397a
+2026-12-13 11:21:32,285 - INFO -  Lote procesado: 732/732
+2026-12-13 11:21:32,286 - INFO - Executing sync query request_id=37a37b0e-d033-4d8f-a6fb-b89084265598
+2026-12-13 11:21:33,125 - INFO -  DIM_DATE: 732 fechas procesadas.
+2026-12-13 11:21:33,125 - INFO -  Cargando DIM_TIME...
+2026-12-13 11:21:33,460 - INFO - Executing sync query request_id=ac0fde4d-4302-4810-a6cc-9062634d2912
+2026-12-13 11:21:33,876 - INFO - Executing sync query request_id=4c3cdc18-f7c6-4d65-b780-742355254fea
+2026-12-13 11:21:41,537 - INFO -  Lote procesado: 10000/86400
+2026-12-13 11:21:41,607 - INFO - Executing sync query request_id=4d05715d-ce8a-4554-b00e-5fa2468535cb
+2026-12-13 11:21:50,600 - INFO -  Lote procesado: 20000/86400
+2026-12-13 11:21:50,671 - INFO - Executing sync query request_id=9027e477-dc45-4179-9cf1-5b63cf255fdd
+2026-12-13 11:22:01,067 - INFO -  Lote procesado: 30000/86400
+2026-12-13 11:22:01,138 - INFO - Executing sync query request_id=48aa064d-7a97-46fe-aad2-ae07298a6898
+2026-12-13 11:22:10,246 - INFO -  Lote procesado: 40000/86400
+2026-12-13 11:22:10,318 - INFO - Executing sync query request_id=9db6d1e2-9e47-4551-8d77-e00551a5992a
+2026-12-13 11:22:18,926 - INFO -  Lote procesado: 50000/86400
+2026-12-13 11:22:18,996 - INFO - Executing sync query request_id=d307442b-ecc1-4c29-97ec-f2519a07ca50
+2026-12-13 11:22:27,356 - INFO -  Lote procesado: 60000/86400
+2026-12-13 11:22:27,426 - INFO - Executing sync query request_id=2371f4ca-3b54-46c3-9a3c-fbd4c1cdb3e6
+2026-12-13 11:22:35,482 - INFO -  Lote procesado: 70000/86400
+2026-12-13 11:22:35,552 - INFO - Executing sync query request_id=0437fff0-5324-4a1a-87a0-adf59389b36c
+2026-12-13 11:22:43,649 - INFO -  Lote procesado: 80000/86400
+2026-12-13 11:22:43,708 - INFO - Executing sync query request_id=6b746208-5cb9-4eae-bd49-d5ce1f8876a1
+2026-12-13 11:22:49,392 - INFO -  Lote procesado: 86400/86400
+2026-12-13 11:22:49,393 - INFO - Executing sync query request_id=130413b6-efc9-4327-b2f4-00f9c185c8d3
+2026-12-13 11:22:50,316 - INFO -  DIM_TIME: 86400 horarios procesados.
+2026-12-13 11:22:50,317 - INFO - Executing sync query request_id=4f2cffe9-ddf1-4d52-87a8-1e5f7079dc50
+2026-12-13 11:22:50,482 - INFO -  Las seis dimensiones fueron procesadas correctamente.
+2026-12-13 11:22:50,529 - INFO - Iniciando carga de FACT_DELIVERIES...
+2026-12-13 11:22:50,530 - INFO - Consultando claves dimensionales...
+2026-12-13 11:22:50,530 - INFO - Executing sync query request_id=584112c4-8774-415f-9ced-34661199e7d3
+2026-12-13 11:22:53,308 - INFO - Executing sync query request_id=a456c602-5437-4b5c-8025-828a16ecd0b1
+2026-12-13 11:22:53,584 - INFO - Executing sync query request_id=1296633b-fcec-4373-bc4d-2a928841fc85
+2026-12-13 11:22:53,913 - INFO - Executing sync query request_id=d2d681f6-a669-4dff-86a1-8e291e726ec8
+2026-12-13 11:22:54,137 - INFO - Executing sync query request_id=77f2d1b1-2b89-424d-910a-2936e1f9b660
+2026-12-13 11:22:54,393 - INFO - Executing sync query request_id=ede3bc94-ebd0-4196-924d-8ce8164756a9
+2026-12-13 11:22:55,322 - INFO - Executing sync query request_id=4b132b92-0455-40f1-b30e-d40c23368da2
+2026-12-13 11:23:14,252 - ERROR - Error cargando hechos: not all arguments converted during string formatting (required 24, got 25)
+2026-12-13 11:23:14,253 - INFO - Executing sync query request_id=bae5d8bb-953f-4664-b938-adbb48429a7a
+2026-12-13 11:23:14,418 - ERROR - Error fatal en ETL: not all arguments converted during string formatting (required 24, got 25)
+2026-12-13 11:23:14,418 - INFO - Conexión PostgreSQL cerrada.
+2026-12-13 11:23:14,419 - INFO - Closing connection
+2026-12-13 11:23:14,419 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-13 11:23:14,563 - INFO - Initiating session logout
+2026-12-13 11:23:14,715 - INFO - Session logout completed successfully
+2026-12-13 11:23:14,715 - INFO - Logout completed successfully
+2026-12-13 11:23:14,715 - INFO - Connection closed successfully
+2026-12-13 11:23:14,716 - INFO - Conexión Snowflake cerrada.
+2026-12-13 11:27:48,744 - INFO -  Pipeline ETL FleetLogix iniciado
+2026-12-13 11:27:48,744 - INFO -  ETL programado para ejecutarse diariamente a las 2:00 AM
+2026-12-13 11:27:48,744 - INFO - Presiona Ctrl+C para detener
+2026-12-13 11:27:48,744 - INFO - Iniciando ETL - Batch ID: 1797179268
+2026-12-13 11:27:48,888 - INFO -  Conectado a PostgreSQL
+2026-12-13 11:27:48,895 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-13 11:27:48,895 - INFO - building a new HTTP client proxy_mode=env
+2026-12-13 11:27:48,902 - INFO - Starting Snowflake login process
+2026-12-13 11:27:48,904 - INFO - Making Snowflake login request login_url=https://OBIEBSR-LC24442.snowflakecomputing.com/session/v1/login-request
+2026-12-13 11:27:51,164 - INFO - Snowflake login completed successfully session_id=431635623411806 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-13 11:27:51,177 - INFO -  Conectado a Snowflake
+2026-12-13 11:27:51,178 - INFO - Executing sync query request_id=3f01474c-c131-47f3-b5e2-17d6d5be4017
+2026-12-13 11:27:51,438 - INFO - Primera carga detectada: preparando extracción histórica completa.
+2026-12-13 11:27:51,494 - INFO - Iniciando extracción de datos...
+2026-12-13 11:27:51,494 - INFO - Extracción histórica: 2024-12-06 hasta 2026-12-07
+2026-12-13 11:27:56,323 - INFO - Extraídos 399697 registros
+2026-12-13 11:27:56,324 - INFO - Iniciando transformación de datos...
+2026-12-13 11:27:57,757 - INFO - Transformados 399697 de 399697 registros (0 rechazados por calidad)
+2026-12-13 11:27:57,758 - INFO -  Iniciando carga de las seis dimensiones...
+2026-12-13 11:27:57,758 - INFO -  Cargando DIM_CUSTOMER...
+2026-12-13 11:27:58,533 - INFO - Executing sync query request_id=eb9b32fb-1885-4847-ac10-84421d62e560
+2026-12-13 11:27:59,469 - INFO - Executing sync query request_id=e47d0cd8-e15d-4513-b73b-ef50845cbbbe
+2026-12-13 11:28:05,699 - INFO -  Lote procesado: 10000/341265
+2026-12-13 11:28:05,764 - INFO - Executing sync query request_id=aa69d4d7-16da-4e70-8f9f-864f575f1415
+2026-12-13 11:28:10,785 - INFO -  Lote procesado: 20000/341265
+2026-12-13 11:28:10,857 - INFO - Executing sync query request_id=35aa1315-f576-4698-802f-7be55fd2a8fb
+2026-12-13 11:28:16,201 - INFO -  Lote procesado: 30000/341265
+2026-12-13 11:28:16,270 - INFO - Executing sync query request_id=e53c4798-2ad4-4dd5-b23a-7273568510d5
+2026-12-13 11:28:20,936 - INFO -  Lote procesado: 40000/341265
+2026-12-13 11:28:21,002 - INFO - Executing sync query request_id=759ad705-cee5-449f-8ed4-ffa5a911e2f2
+2026-12-13 11:28:26,077 - INFO -  Lote procesado: 50000/341265
+2026-12-13 11:28:26,144 - INFO - Executing sync query request_id=4b11c776-fa62-4639-8c59-c6d85299839e
+2026-12-13 11:28:31,280 - INFO -  Lote procesado: 60000/341265
+2026-12-13 11:28:31,347 - INFO - Executing sync query request_id=9d27184d-29d0-4732-b328-21449db390e4
+2026-12-13 11:28:36,833 - INFO -  Lote procesado: 70000/341265
+2026-12-13 11:28:36,901 - INFO - Executing sync query request_id=fc7f8baa-4e0c-4b46-b12a-c00bc0aa5400
+2026-12-13 11:28:41,713 - INFO -  Lote procesado: 80000/341265
+2026-12-13 11:28:41,781 - INFO - Executing sync query request_id=7bca945e-385c-4ffa-a7b7-272da73dd0d4
+2026-12-13 11:28:46,774 - INFO -  Lote procesado: 90000/341265
+2026-12-13 11:28:46,842 - INFO - Executing sync query request_id=d7e5709b-3690-44be-8cb1-b16ae5939a57
+2026-12-13 11:28:51,569 - INFO -  Lote procesado: 100000/341265
+2026-12-13 11:28:51,633 - INFO - Executing sync query request_id=76eb5571-62b9-4fc9-a3df-00f44ad383ac
+2026-12-13 11:28:56,597 - INFO -  Lote procesado: 110000/341265
+2026-12-13 11:28:56,663 - INFO - Executing sync query request_id=041a77cf-d48f-4fb3-9a3a-9f40b145a877
+2026-12-13 11:29:00,945 - INFO -  Lote procesado: 120000/341265
+2026-12-13 11:29:01,011 - INFO - Executing sync query request_id=9d12b8ac-5ede-4d36-b630-612fa138954e
+2026-12-13 11:29:05,689 - INFO -  Lote procesado: 130000/341265
+2026-12-13 11:29:05,755 - INFO - Executing sync query request_id=3e3a3588-e0cd-4c8e-847b-b19d0d7f1be0
+2026-12-13 11:29:11,424 - INFO -  Lote procesado: 140000/341265
+2026-12-13 11:29:11,490 - INFO - Executing sync query request_id=358dd185-0da2-455c-a113-ee2b566fa5b0
+2026-12-13 11:29:17,613 - INFO -  Lote procesado: 150000/341265
+2026-12-13 11:29:17,678 - INFO - Executing sync query request_id=ef71045f-9261-4c8f-8959-a311788c577e
+2026-12-13 11:29:22,781 - INFO -  Lote procesado: 160000/341265
+2026-12-13 11:29:22,851 - INFO - Executing sync query request_id=fbcc8610-b9af-48a3-9077-1c4164699fa9
+2026-12-13 11:29:27,761 - INFO -  Lote procesado: 170000/341265
+2026-12-13 11:29:27,826 - INFO - Executing sync query request_id=a4eca78e-3fc8-4a33-be14-3ea35cc16af9
+2026-12-13 11:29:32,736 - INFO -  Lote procesado: 180000/341265
+2026-12-13 11:29:32,801 - INFO - Executing sync query request_id=09b5a4f5-b76c-4a36-a623-93f47a7eba7d
+2026-12-13 11:29:37,529 - INFO -  Lote procesado: 190000/341265
+2026-12-13 11:29:37,594 - INFO - Executing sync query request_id=d1daf2a0-90e3-4ace-85e6-718f24a22dfe
+2026-12-13 11:29:42,977 - INFO -  Lote procesado: 200000/341265
+2026-12-13 11:29:43,043 - INFO - Executing sync query request_id=5f4643e9-3b95-4fb4-96fb-139b57034fee
+2026-12-13 11:29:47,775 - INFO -  Lote procesado: 210000/341265
+2026-12-13 11:29:47,842 - INFO - Executing sync query request_id=a8310e54-3c6c-41a0-92a1-74064740303b
+2026-12-13 11:29:52,797 - INFO -  Lote procesado: 220000/341265
+2026-12-13 11:29:52,864 - INFO - Executing sync query request_id=cb13308f-9621-4a57-823c-ba7ae9498c48
+2026-12-13 11:29:57,809 - INFO -  Lote procesado: 230000/341265
+2026-12-13 11:29:57,888 - INFO - Executing sync query request_id=75445d46-f703-48d2-91c3-8b3797cc34fa
+2026-12-13 11:30:02,430 - INFO -  Lote procesado: 240000/341265
+2026-12-13 11:30:02,497 - INFO - Executing sync query request_id=b2af8f6c-9d62-4ade-97b0-71650cc481ca
+2026-12-13 11:30:08,222 - INFO -  Lote procesado: 250000/341265
+2026-12-13 11:30:08,287 - INFO - Executing sync query request_id=76ebff58-3fc7-4fd2-82c4-f750708f33e4
+2026-12-13 11:30:13,851 - INFO -  Lote procesado: 260000/341265
+2026-12-13 11:30:13,915 - INFO - Executing sync query request_id=3ebb8796-ca1e-4816-b661-bc224934eb7a
+2026-12-13 11:30:18,995 - INFO -  Lote procesado: 270000/341265
+2026-12-13 11:30:19,059 - INFO - Executing sync query request_id=f610404c-3b5e-44df-b192-98f8c9ad197b
+2026-12-13 11:30:24,568 - INFO -  Lote procesado: 280000/341265
+2026-12-13 11:30:24,634 - INFO - Executing sync query request_id=637d3b7b-cd28-4593-820b-4e0b3c88effb
+2026-12-13 11:30:29,837 - INFO -  Lote procesado: 290000/341265
+2026-12-13 11:30:29,903 - INFO - Executing sync query request_id=dbdd920a-5ed9-4444-aae4-2960e9325d29
+2026-12-13 11:30:35,091 - INFO -  Lote procesado: 300000/341265
+2026-12-13 11:30:35,156 - INFO - Executing sync query request_id=772f6bd4-b4c2-4b1a-852c-2d562c69b1ba
+2026-12-13 11:30:40,481 - INFO -  Lote procesado: 310000/341265
+2026-12-13 11:30:40,548 - INFO - Executing sync query request_id=8bd85ddb-e835-4338-a3d1-2e0ad2ff5a29
+2026-12-13 11:30:46,094 - INFO -  Lote procesado: 320000/341265
+2026-12-13 11:30:46,157 - INFO - Executing sync query request_id=efae39f0-f32c-463d-80d2-6841fe1ba7f6
+2026-12-13 11:30:53,182 - INFO -  Lote procesado: 330000/341265
+2026-12-13 11:30:53,246 - INFO - Executing sync query request_id=d970d97d-9d8e-478a-a73c-a78b92917aaa
+2026-12-13 11:30:59,826 - INFO -  Lote procesado: 340000/341265
+2026-12-13 11:30:59,836 - INFO - Executing sync query request_id=d260835f-8bb6-47ad-ac3c-1b54134491ec
+2026-12-13 11:31:00,764 - INFO -  Lote procesado: 341265/341265
+2026-12-13 11:31:00,765 - INFO - Executing sync query request_id=0ba52072-7e02-4060-b6f5-3b94aaf02c47
+2026-12-13 11:31:02,938 - INFO -  DIM_CUSTOMER: 341265 clientes procesados.
+2026-12-13 11:31:02,938 - INFO -  Cargando DIM_DRIVER...
+2026-12-13 11:31:02,943 - INFO - Executing sync query request_id=8c16cd6d-de0c-4ec2-ad44-a40bb9b70896
+2026-12-13 11:31:03,304 - INFO - Validación DIM_DRIVER: 400 conductores únicos.
+2026-12-13 11:31:03,310 - INFO - Executing sync query request_id=bfa205c3-2540-4300-978f-a53c11af80fb
+2026-12-13 11:31:03,947 - INFO -  Lote procesado: 400/400
+2026-12-13 11:31:03,948 - INFO - Executing sync query request_id=7fe7c2a0-e935-4fd5-a340-642013824220
+2026-12-13 11:31:04,522 - INFO - Executing sync query request_id=f4d3cc31-8bf2-4696-a897-9c02656f5d78
+2026-12-13 11:31:05,092 - INFO - DIM_DRIVER: 400 conductores procesados.
+2026-12-13 11:31:05,092 - INFO -  Cargando DIM_ROUTE...
+2026-12-13 11:31:05,094 - INFO - Executing sync query request_id=2bf32aa2-ac5e-40fd-9c8b-c5098c61d003
+2026-12-13 11:31:05,447 - INFO - Executing sync query request_id=3327d4c3-8899-4a91-9de8-f847c7aeab71
+2026-12-13 11:31:05,948 - INFO -  Lote procesado: 50/50
+2026-12-13 11:31:05,949 - INFO - Executing sync query request_id=5ca198a8-3dd2-4ba9-86bb-50152557327e
+2026-12-13 11:31:06,626 - INFO -  DIM_ROUTE: 50 rutas procesadas.
+2026-12-13 11:31:06,627 - INFO -  Cargando DIM_VEHICLE...
+2026-12-13 11:31:06,631 - INFO - Executing sync query request_id=a747c804-b1f0-410a-8938-91118c854211
+2026-12-13 11:31:07,022 - INFO - Executing sync query request_id=b6399a67-72d6-43d7-93cb-56515ccad4b1
+2026-12-13 11:31:07,648 - INFO -  Lote procesado: 200/200
+2026-12-13 11:31:07,649 - INFO - Executing sync query request_id=767f62f9-fd6c-43be-b423-7764f789b583
+2026-12-13 11:31:08,171 - INFO - Executing sync query request_id=6d19cf41-77d8-46e5-a526-dbf5e2fc4f89
+2026-12-13 11:31:09,097 - INFO -  DIM_VEHICLE: 200 vehículos procesados.
+2026-12-13 11:31:09,097 - INFO -  Cargando DIM_DATE...
+2026-12-13 11:31:09,217 - INFO - Executing sync query request_id=50c70181-ef16-4a41-88df-f2c5421b9d8d
+2026-12-13 11:31:09,614 - INFO - Executing sync query request_id=200da68a-14dd-4934-8f5b-94c294036348
+2026-12-13 11:31:10,668 - INFO -  Lote procesado: 732/732
+2026-12-13 11:31:10,669 - INFO - Executing sync query request_id=eb7f75bd-8e2b-4cad-80f7-092298253df6
+2026-12-13 11:31:11,346 - INFO -  DIM_DATE: 732 fechas procesadas.
+2026-12-13 11:31:11,346 - INFO -  Cargando DIM_TIME...
+2026-12-13 11:31:11,658 - INFO - Executing sync query request_id=ab06b6b0-0de4-418a-8a25-17456659e7c7
+2026-12-13 11:31:12,107 - INFO - Executing sync query request_id=5000ed96-50e0-4f5e-ad4e-6dd1080a61b2
+2026-12-13 11:31:19,599 - INFO -  Lote procesado: 10000/86400
+2026-12-13 11:31:19,668 - INFO - Executing sync query request_id=aabb7700-946d-448f-b487-03a92c2406f5
+2026-12-13 11:31:28,539 - INFO -  Lote procesado: 20000/86400
+2026-12-13 11:31:28,616 - INFO - Executing sync query request_id=35a0466b-303a-4fa7-93f1-0f9bf5dce57b
+2026-12-13 11:31:37,525 - INFO -  Lote procesado: 30000/86400
+2026-12-13 11:31:37,594 - INFO - Executing sync query request_id=043a6ff4-4140-4e07-9944-c16f1ed8007d
+2026-12-13 11:31:45,238 - INFO -  Lote procesado: 40000/86400
+2026-12-13 11:31:45,308 - INFO - Executing sync query request_id=04d5459d-2933-4a0e-939d-ed47ddc1c191
+2026-12-13 11:31:54,020 - INFO -  Lote procesado: 50000/86400
+2026-12-13 11:31:54,088 - INFO - Executing sync query request_id=59ea54eb-f233-4e1d-b93f-ee2e746c37d8
+2026-12-13 11:32:04,152 - INFO -  Lote procesado: 60000/86400
+2026-12-13 11:32:04,217 - INFO - Executing sync query request_id=0f228684-18f7-4ae8-bbbc-300a60179d10
+2026-12-13 11:32:12,208 - INFO -  Lote procesado: 70000/86400
+2026-12-13 11:32:12,274 - INFO - Executing sync query request_id=107e9963-93de-47ee-a804-009b09f9f057
+2026-12-13 11:32:19,931 - INFO -  Lote procesado: 80000/86400
+2026-12-13 11:32:19,973 - INFO - Executing sync query request_id=55f7a5d3-b64e-4a95-a42d-c85027ef4050
+2026-12-13 11:32:24,729 - INFO -  Lote procesado: 86400/86400
+2026-12-13 11:32:24,730 - INFO - Executing sync query request_id=8b7bd4c6-13ec-4b38-9c4d-575c539733f5
+2026-12-13 11:32:25,614 - INFO -  DIM_TIME: 86400 horarios procesados.
+2026-12-13 11:32:25,614 - INFO - Executing sync query request_id=1da89423-b21b-42d4-8c0e-b08778b955e2
+2026-12-13 11:32:25,794 - INFO -  Las seis dimensiones fueron procesadas correctamente.
+2026-12-13 11:32:25,837 - INFO - Iniciando carga de FACT_DELIVERIES...
+2026-12-13 11:32:25,838 - INFO - Consultando claves dimensionales...
+2026-12-13 11:32:25,838 - INFO - Executing sync query request_id=e058897a-9fd2-4558-add2-20c6465e15bb
+2026-12-13 11:32:29,005 - INFO - Executing sync query request_id=8b2b1683-9d0e-4a55-a729-a636ba951fe9
+2026-12-13 11:32:29,297 - INFO - Executing sync query request_id=63c88299-4f2f-4343-b434-3c85d82275fb
+2026-12-13 11:32:29,549 - INFO - Executing sync query request_id=48058544-8e63-4668-bfd2-5bb1b3fa4921
+2026-12-13 11:32:29,872 - INFO - Executing sync query request_id=2b7ee756-0faf-4b5d-beca-4bf7cc48bf00
+2026-12-13 11:32:30,147 - INFO - Executing sync query request_id=9a1f5df0-9d3f-4e51-badb-5e20cfee62fc
+2026-12-13 11:32:31,066 - INFO - Executing sync query request_id=092ed5e3-d8c4-43db-88be-aa56825ff24b
+2026-12-13 11:32:49,218 - INFO - Executing sync query request_id=64b317cf-1902-4e9e-94e1-cffcad9a8d83
+2026-12-13 11:32:51,360 - INFO - Executing sync query request_id=1d2fb15d-a263-45ce-8af2-30a0a43ba4b2
+2026-12-13 11:32:53,629 - INFO - Executing sync query request_id=7c19c101-d916-4f8f-9459-99fea9024b7d
+2026-12-13 11:32:55,664 - INFO - Executing sync query request_id=f959d957-4b50-4216-9139-6614889e330e
+2026-12-13 11:32:57,799 - INFO - Executing sync query request_id=e5b02ae9-d7b4-4504-aadb-9a9c9349bec5
+2026-12-13 11:32:59,917 - INFO - Executing sync query request_id=9d52550b-d9bc-434a-a343-d4474360341e
+2026-12-13 11:33:02,019 - INFO - Executing sync query request_id=98ed23e7-f08a-4cf4-951f-b43258291a59
+2026-12-13 11:33:04,272 - INFO - Executing sync query request_id=65a3345a-8d20-4e30-b42e-8a3f0fab7377
+2026-12-13 11:33:06,995 - INFO - Executing sync query request_id=3e12b578-32d6-4735-a9ec-e8f501668948
+2026-12-13 11:33:09,147 - INFO - Executing sync query request_id=1eedb330-8e1f-4fbd-a0e2-0768f42df825
+2026-12-13 11:33:11,297 - INFO - Executing sync query request_id=65b284a4-186e-4f25-99c1-eaa55ca5ed38
+2026-12-13 11:33:13,274 - INFO - Executing sync query request_id=c7c7dae6-1b37-4185-9ca4-7f319741f643
+2026-12-13 11:33:15,421 - INFO - Executing sync query request_id=ac41fee5-47ba-41bb-a530-f76ab7fd5013
+2026-12-13 11:33:17,362 - INFO - Executing sync query request_id=0493c77c-c737-48f1-9392-a53268aedb86
+2026-12-13 11:33:19,298 - INFO - Executing sync query request_id=71922f9a-7553-42bd-b56a-4afc3232270b
+2026-12-13 11:33:21,464 - INFO - Executing sync query request_id=e4a8311b-040c-4d13-bcee-b7f282e6a3c4
+2026-12-13 11:33:23,527 - INFO - Executing sync query request_id=26fdd19f-fb06-4992-bc54-e205bb0bd1a0
+2026-12-13 11:33:27,517 - INFO - Executing sync query request_id=df48deb9-25fe-433a-bfea-32efc50e906d
+2026-12-13 11:33:29,582 - INFO - Executing sync query request_id=7c067dcf-0dae-47b7-be55-a422db957a24
+2026-12-13 11:33:31,855 - INFO - Executing sync query request_id=13a4a8c7-71ff-4453-b0ce-a5c85198957b
+2026-12-13 11:33:34,036 - INFO - Executing sync query request_id=85f11c42-99cc-4f9b-a622-979beb3653bf
+2026-12-13 11:33:36,084 - INFO - Executing sync query request_id=26235a05-34b6-43c1-ba96-c0669c33365d
+2026-12-13 11:33:38,143 - INFO - Executing sync query request_id=5e8d8091-179e-4ad9-9ee0-2803ecb76b02
+2026-12-13 11:33:40,289 - INFO - Executing sync query request_id=63e707ca-9f35-42ca-bc7e-8f52543b014e
+2026-12-13 11:33:42,596 - INFO - Executing sync query request_id=31a86868-8582-4922-8eb5-42e6cfda16ff
+2026-12-13 11:33:44,555 - INFO - Executing sync query request_id=bcc7cae9-26b1-402f-b654-3c4f0c1acd4c
+2026-12-13 11:33:46,621 - INFO - Executing sync query request_id=93fff32a-7bb5-461b-acb9-ee6a9e86a890
+2026-12-13 11:33:48,676 - INFO - Executing sync query request_id=ad3ef611-d92f-4ba2-a333-2aeb3a60f006
+2026-12-13 11:33:50,643 - INFO - Executing sync query request_id=1d9716d6-8c62-4a27-862e-d28275cd825d
+2026-12-13 11:33:52,649 - INFO - Executing sync query request_id=2a62f65c-14c0-45be-9432-d60d6985b32e
+2026-12-13 11:33:54,759 - INFO - Executing sync query request_id=8a67df43-4437-474b-87a3-ce46fb03cb0b
+2026-12-13 11:33:58,230 - INFO - Executing sync query request_id=f3291ad1-fc1b-40aa-b019-74910d181cfe
+2026-12-13 11:34:00,319 - INFO - Executing sync query request_id=037069c3-f90e-4fbf-b620-5282ca635914
+2026-12-13 11:34:02,687 - INFO - Executing sync query request_id=b349233a-b1b7-407c-bb41-7268d65bc57e
+2026-12-13 11:34:04,738 - INFO - Executing sync query request_id=d1fc4fb8-6f53-4c3a-a11a-ddb95d6c005e
+2026-12-13 11:34:07,113 - INFO - Executing sync query request_id=d2a2ca6e-3654-4841-93ba-c2dfcab90f63
+2026-12-13 11:34:09,502 - INFO - Executing sync query request_id=683cec02-6cf6-4f76-9ceb-a1fee7924a61
+2026-12-13 11:34:11,811 - INFO - Executing sync query request_id=affbf9c2-9de9-4460-ba62-894988d965a2
+2026-12-13 11:34:14,020 - INFO - Executing sync query request_id=4c218bf3-2e43-4dde-aebd-4a0354f806ba
+2026-12-13 11:34:16,288 - INFO - Executing sync query request_id=b034ed8c-ffda-49ae-82d1-3a4f2bb0aa4c
+2026-12-13 11:34:18,629 - INFO - Executing sync query request_id=f04fb120-1d75-4b2d-be7f-99e20c092471
+2026-12-13 11:34:20,743 - INFO - Executing sync query request_id=217d1ede-1c3c-4660-b176-ed76ca11acb0
+2026-12-13 11:34:22,931 - INFO - Executing sync query request_id=5592cc65-266a-4aef-9468-dbf0bb417f36
+2026-12-13 11:34:25,230 - INFO - Executing sync query request_id=593cedff-245a-450f-9d66-bbf5443e1cff
+2026-12-13 11:34:27,536 - INFO - Executing sync query request_id=29db64a3-34f3-401c-bd79-6649f1584608
+2026-12-13 11:34:29,686 - INFO - Executing sync query request_id=c58209de-b9ea-428c-b352-b838cd646f6b
+2026-12-13 11:34:32,245 - INFO - Executing sync query request_id=82583f7d-f1c1-4c6c-a3e6-a1f4b82ce8ba
+2026-12-13 11:34:34,415 - INFO - Executing sync query request_id=677032c5-f07e-420c-b827-efce14582da7
+2026-12-13 11:34:36,660 - INFO - Executing sync query request_id=f6c9944d-d94b-4381-8dd4-c2d0c84e0540
+2026-12-13 11:34:39,075 - INFO - Executing sync query request_id=88419b0f-aab4-46ce-83b0-17a178cfc837
+2026-12-13 11:34:41,195 - INFO - Executing sync query request_id=2b57d9fe-70a5-473a-9eef-3ea30f9114e2
+2026-12-13 11:34:43,469 - INFO - Executing sync query request_id=62aa9274-b1cc-4dd8-80ec-1748457ed4f2
+2026-12-13 11:34:45,637 - INFO - Executing sync query request_id=b6476e33-6feb-4780-ab47-b01d327e335e
+2026-12-13 11:34:47,860 - INFO - Executing sync query request_id=4a014876-d501-494b-9837-55fbcbbe0b35
+2026-12-13 11:34:49,896 - INFO - Executing sync query request_id=f68967d0-5d53-411c-82ab-f8ea49cae58f
+2026-12-13 11:34:52,744 - INFO - Executing sync query request_id=abf7fba8-871d-4f4c-895c-380f1f14113f
+2026-12-13 11:34:54,844 - INFO - Executing sync query request_id=c6efeb2f-e185-45de-8b5e-48a83593fa91
+2026-12-13 11:34:57,018 - INFO - Executing sync query request_id=663bfba7-5c06-4402-80b0-6a9f1eafc390
+2026-12-13 11:34:59,213 - INFO - Executing sync query request_id=c7156e2a-7343-476f-b4de-ca81a62dadea
+2026-12-13 11:35:01,194 - INFO - Executing sync query request_id=81e36ee3-23a3-40ef-93e3-da2a9e1b2759
+2026-12-13 11:35:03,905 - INFO - Executing sync query request_id=4a7a5576-ff51-41cb-9d50-e370d34965aa
+2026-12-13 11:35:07,053 - INFO - Executing sync query request_id=f822ce55-6c81-4707-9aa5-b19d9cd88df9
+2026-12-13 11:35:09,572 - INFO - Executing sync query request_id=83e2adae-8a4d-48ab-b1e9-fa67051edb05
+2026-12-13 11:35:12,142 - INFO - Executing sync query request_id=67a38f56-5de4-48cc-99f3-5fa90f1b796e
+2026-12-13 11:35:14,655 - INFO - Executing sync query request_id=deb639b0-73cd-4813-8063-5433f7aa404e
+2026-12-13 11:35:16,959 - INFO - Executing sync query request_id=5eb417b6-9775-41ee-8ca0-c33b1d4d884b
+2026-12-13 11:35:19,286 - INFO - Executing sync query request_id=3f3df913-5e18-41f5-9db7-e5ccc082030d
+2026-12-13 11:35:21,837 - INFO - Executing sync query request_id=e10e466f-cab3-4374-bcfc-55932c2a13da
+2026-12-13 11:35:24,224 - INFO - Executing sync query request_id=5ead0d21-24d8-476b-91e3-1bce21375cc6
+2026-12-13 11:35:26,912 - INFO - Executing sync query request_id=f5f643e5-fc67-4130-a522-833dc4da8be6
+2026-12-13 11:35:29,241 - INFO - Executing sync query request_id=eb62c86d-5f8e-450c-aec4-1e55554a9b6c
+2026-12-13 11:35:31,676 - INFO - Executing sync query request_id=70598c1f-d5f5-4c04-a12d-a00006c06d5b
+2026-12-13 11:35:33,882 - INFO - Executing sync query request_id=2f153f74-b496-431f-b020-8ec3126e6225
+2026-12-13 11:35:36,258 - INFO - Executing sync query request_id=ab0a9a00-046c-4293-8c28-dc7d7afa2e95
+2026-12-13 11:35:38,501 - INFO - Executing sync query request_id=73662d95-8dc8-4739-8c86-a1b8dbdd331a
+2026-12-13 11:35:40,632 - INFO - Executing sync query request_id=e660f7e0-300f-4408-b55c-e642ecce83f2
+2026-12-13 11:35:42,798 - INFO - Executing sync query request_id=371b9586-7d03-4222-9212-66dd86d883cf
+2026-12-13 11:35:44,904 - INFO - Executing sync query request_id=372e64d4-88f0-4320-90a1-11b9002620dd
+2026-12-13 11:35:47,075 - INFO - Executing sync query request_id=6634eecc-d72a-4810-899e-7ce1981fd740
+2026-12-13 11:35:49,272 - INFO - Executing sync query request_id=680b52e6-f1e1-45ea-a0c7-6541646e620b
+2026-12-13 11:35:51,407 - INFO - Executing sync query request_id=4b910c65-4204-473b-bbdc-bea12a3c8cde
+2026-12-13 11:35:53,978 - INFO - Executing sync query request_id=ff2d948f-d852-4133-b5ab-9a9e842e6bcf
+2026-12-13 11:35:56,294 - INFO - Executing sync query request_id=f5424f5d-bdcb-446d-8009-f381a824ac07
+2026-12-13 11:35:58,639 - INFO - Executing sync query request_id=f51d7104-f6b1-4753-9818-8f8b2b53aefb
+2026-12-13 11:36:00,844 - INFO - Executing sync query request_id=19833dd5-1da5-4060-909d-1650d2c6135f
+2026-12-13 11:36:02,879 - INFO - Executing sync query request_id=33f89c28-2d3c-4a9a-8476-65a82f1db368
+2026-12-13 11:36:05,243 - INFO - Executing sync query request_id=e4cd9d9f-9126-4406-a6d4-cea6b3945fc9
+2026-12-13 11:36:07,763 - INFO - Executing sync query request_id=d1ac1fa7-c548-4094-904c-927e7c39bb3e
+2026-12-13 11:36:09,960 - INFO - Executing sync query request_id=d84a18fb-dc66-493b-97bc-52a1baf8d5c5
+2026-12-13 11:36:12,747 - INFO - Executing sync query request_id=1d530f14-1228-43fb-83a0-15a9ced95dfe
+2026-12-13 11:36:15,036 - INFO - Executing sync query request_id=d3ea4b55-b067-4503-907f-371188e4d3bd
+2026-12-13 11:36:17,275 - INFO - Executing sync query request_id=ee341d4c-64d9-4a69-92a1-9d06e321b6b0
+2026-12-13 11:36:19,348 - INFO - Executing sync query request_id=f9493964-daae-423c-9cab-c15d3e75771a
+2026-12-13 11:36:21,545 - INFO - Executing sync query request_id=b9991494-e736-440d-be76-5ef45fa4c0dd
+2026-12-13 11:36:23,698 - INFO - Executing sync query request_id=6860adcf-1435-407f-96b0-e94b003f0f4b
+2026-12-13 11:36:25,966 - INFO - Executing sync query request_id=95584ab5-010d-41e4-8142-ecfae487a6d9
+2026-12-13 11:36:29,024 - INFO - Executing sync query request_id=be2dbbd5-80f9-4cca-ba2c-df89cb218687
+2026-12-13 11:36:32,012 - INFO - Executing sync query request_id=a408aaa4-1b39-47c4-aa19-75a6b4b5273e
+2026-12-13 11:36:34,469 - INFO - Executing sync query request_id=959094a6-7b04-489b-a332-208f7b88feed
+2026-12-13 11:36:36,763 - INFO - Executing sync query request_id=60d3ad57-d9b1-49c8-b2e5-09e3cc139906
+2026-12-13 11:36:38,979 - INFO - Executing sync query request_id=e7dc6e66-594a-4cfa-9f15-5eb985ca1587
+2026-12-13 11:36:41,015 - INFO - Executing sync query request_id=e315ad1d-4d7a-4399-869b-4c904b476460
+2026-12-13 11:36:42,989 - INFO - Executing sync query request_id=54c591e4-ef44-4c35-b3e5-c519b3365c1f
+2026-12-13 11:36:45,061 - INFO - Executing sync query request_id=9f97f86b-5ae2-4cff-b6ac-945d892a8a6f
+2026-12-13 11:36:47,140 - INFO - Executing sync query request_id=8ba44ff2-4a47-45a6-a46d-79acb032ea18
+2026-12-13 11:36:49,465 - INFO - Executing sync query request_id=da7d8394-045f-4839-ba0f-8ac7abab0677
+2026-12-13 11:36:51,740 - INFO - Executing sync query request_id=e1898bbe-32de-4ba4-9de7-080bb212e5d3
+2026-12-13 11:36:53,934 - INFO - Executing sync query request_id=59aa9284-806d-4b59-b405-705e154b0e2e
+2026-12-13 11:36:56,318 - INFO - Executing sync query request_id=4c404a81-e40f-4808-8806-e803faa55f61
+2026-12-13 11:36:59,985 - INFO - Executing sync query request_id=ed087a53-9101-49b2-92dd-a1556faceab3
+2026-12-13 11:37:02,192 - INFO - Executing sync query request_id=7307891c-c89b-4642-8f4d-460239b052e7
+2026-12-13 11:37:04,732 - INFO - Executing sync query request_id=7a279c37-abdb-4fe3-b646-35cde26dd812
+2026-12-13 11:37:06,845 - INFO - Executing sync query request_id=170b1f84-2ad3-46d0-98a5-77f5860af236
+2026-12-13 11:37:08,751 - INFO - Executing sync query request_id=12593ca0-739b-4981-959f-54aae4f5af37
+2026-12-13 11:37:10,961 - INFO - Executing sync query request_id=f1cf8c59-1423-4cfb-b1eb-f3449e480a78
+2026-12-13 11:37:12,981 - INFO - Executing sync query request_id=e9214693-7b01-4f87-a244-11f058467e6f
+2026-12-13 11:37:15,512 - INFO - Executing sync query request_id=be48106e-72f3-4a5a-8413-2f2fc2fb11d9
+2026-12-13 11:37:17,670 - INFO - Executing sync query request_id=5e7faecd-a01b-487a-a691-8d953983ba61
+2026-12-13 11:37:20,031 - INFO - Executing sync query request_id=e028ffa5-de2a-4db3-b8ba-050ae3d22f05
+2026-12-13 11:37:22,149 - INFO - Executing sync query request_id=ff7bcde2-7036-4582-bf4c-fb10319d9f63
+2026-12-13 11:37:24,376 - INFO - Executing sync query request_id=440ccbb2-e571-4154-bd40-42f4c6e41aeb
+2026-12-13 11:37:26,750 - INFO - Executing sync query request_id=b61a9dde-0059-4f97-963d-2778ee163ff5
+2026-12-13 11:37:31,176 - INFO - Executing sync query request_id=dc844ef3-c865-4baa-b08c-839265de5106
+2026-12-13 11:37:33,297 - INFO - Executing sync query request_id=8d13cdf0-359c-417a-bf8f-244510e9f43b
+2026-12-13 11:37:35,287 - INFO - Executing sync query request_id=5282fe2a-1436-4548-80ea-c44fa240791a
+2026-12-13 11:37:37,591 - INFO - Executing sync query request_id=8a5daa7a-b58e-488c-9608-e225c8643112
+2026-12-13 11:37:39,584 - INFO - Executing sync query request_id=82f5253c-f50c-41c3-a00b-b319820ff743
+2026-12-13 11:37:41,760 - INFO - Executing sync query request_id=72353d1d-bec1-426c-a1f0-c0acac4beda3
+2026-12-13 11:37:43,751 - INFO - Executing sync query request_id=39ed7a09-fc2e-486a-9215-91642a11f69c
+2026-12-13 11:37:45,613 - INFO - Executing sync query request_id=bce4b97c-cf2b-4dce-a409-fe4da83aaa3d
+2026-12-13 11:37:47,688 - INFO - Executing sync query request_id=33c97500-25c5-4f2f-b5ea-4881f1c5fa15
+2026-12-13 11:37:49,650 - INFO - Executing sync query request_id=d7d39abc-01b4-4cc9-a11d-7f981b15d3a0
+2026-12-13 11:37:52,503 - INFO - Executing sync query request_id=9cc724ba-3a45-4765-a6b6-fcaf6341aed1
+2026-12-13 11:37:54,559 - INFO - Executing sync query request_id=77fb900a-2d12-45c1-97a9-95445da93317
+2026-12-13 11:37:56,520 - INFO - Executing sync query request_id=e2286522-f62a-4482-a5c0-ec0b0de92d83
+2026-12-13 11:37:58,725 - INFO - Executing sync query request_id=8cea86da-d87b-4418-8476-f031320084b0
+2026-12-13 11:38:00,802 - INFO - Executing sync query request_id=a0cb5d92-384b-4837-90c2-68d3386098e6
+2026-12-13 11:38:03,207 - INFO - Executing sync query request_id=c925aecc-88d7-44e1-b434-9eb1de2b9a63
+2026-12-13 11:38:05,952 - INFO - Executing sync query request_id=6d32a71d-e2ba-4ad9-a2a3-4108d4d96a22
+2026-12-13 11:38:08,253 - INFO - Executing sync query request_id=e8f9eb49-2f49-4dfc-97b0-fd9ab7c4231d
+2026-12-13 11:38:10,286 - INFO - Executing sync query request_id=ec869c2f-4276-45af-a922-434428607bed
+2026-12-13 11:38:12,228 - INFO - Executing sync query request_id=8c1fb85e-f5af-4998-8d70-20a815275c61
+2026-12-13 11:38:14,180 - INFO - Executing sync query request_id=f1074346-f82a-45c6-90f4-501e587da7f5
+2026-12-13 11:38:16,102 - INFO - Executing sync query request_id=732f5dd4-c5f0-4372-ada6-24d9086772ed
+2026-12-13 11:38:18,463 - INFO - Executing sync query request_id=98d2bf05-107e-49c5-b376-e21c6da436a4
+2026-12-13 11:38:20,513 - INFO - Executing sync query request_id=f3934637-be07-4c2b-ac13-1bfb7f286404
+2026-12-13 11:38:22,710 - INFO - Executing sync query request_id=b763ffb5-82ca-4c90-aca7-06ce6731716d
+2026-12-13 11:38:24,989 - INFO - Executing sync query request_id=f8ec1147-ecf5-4b61-88f7-b859a5f2e95b
+2026-12-13 11:38:27,054 - INFO - Executing sync query request_id=d98c7b2c-243e-471e-b694-3e11da42eea4
+2026-12-13 11:38:29,221 - INFO - Executing sync query request_id=46d9e107-6c12-40da-8526-5e4741cbec13
+2026-12-13 11:38:31,587 - INFO - Executing sync query request_id=26ec140a-25e1-4c84-b68c-32ed4136264b
+2026-12-13 11:38:33,553 - INFO - Executing sync query request_id=7b201449-7115-4f0a-930b-cf50c49f2654
+2026-12-13 11:38:35,871 - INFO - Executing sync query request_id=47cde7a8-0441-44e7-88b4-4b968052a28a
+2026-12-13 11:38:37,811 - INFO - Executing sync query request_id=01aa1982-2e78-40e7-9805-98301eef2952
+2026-12-13 11:38:40,082 - INFO - Executing sync query request_id=841eb4fc-6e8e-4689-8bed-596e7f1e489e
+2026-12-13 11:38:42,316 - INFO - Executing sync query request_id=05f955a8-fd67-4123-bee1-c978dfeb2e2b
+2026-12-13 11:38:45,860 - INFO - Executing sync query request_id=4305e865-f906-4032-a33e-a9453a37ea0a
+2026-12-13 11:38:48,962 - INFO - Executing sync query request_id=3f92f79b-648f-4baa-85f9-c9b1d02e8738
+2026-12-13 11:38:51,143 - INFO - Executing sync query request_id=4a8a1594-590d-4f6d-8871-fb3fd069d101
+2026-12-13 11:38:53,777 - INFO - Executing sync query request_id=47edc691-a9c6-4b54-b29d-3e98abc5175a
+2026-12-13 11:38:55,887 - INFO - Executing sync query request_id=d5012673-0c2a-4fef-a443-650003257a2b
+2026-12-13 11:38:57,771 - INFO - Executing sync query request_id=766187a4-4ed7-47d3-83ac-9eacb1330186
+2026-12-13 11:38:59,841 - INFO - Executing sync query request_id=7660d9f2-a73b-4cc7-8e1b-745c7b3b6151
+2026-12-13 11:39:01,766 - INFO - Executing sync query request_id=6bca999c-5d63-4f27-8cb0-cbe777b8bb9f
+2026-12-13 11:39:03,812 - INFO - Executing sync query request_id=4e75387d-19aa-4d63-a491-590743476441
+2026-12-13 11:39:06,675 - INFO - Executing sync query request_id=6636d1c4-9d51-4028-a557-f135cb4aa2dc
+2026-12-13 11:39:08,905 - INFO - Executing sync query request_id=9de646a4-d9c8-473a-ba1a-375ad02dc6c7
+2026-12-13 11:39:11,405 - INFO - Executing sync query request_id=728ae292-9e56-4e88-82f7-47803325d49f
+2026-12-13 11:39:13,487 - INFO - Executing sync query request_id=886c6d2c-2fca-4cb7-93f5-aa1be8b40dde
+2026-12-13 11:39:15,984 - INFO - Executing sync query request_id=fbd2a9b5-f978-4453-9f48-e0b80aaa305b
+2026-12-13 11:39:18,172 - INFO - Executing sync query request_id=e1bdaecd-32f3-4aa4-aecf-138f1cc48596
+2026-12-13 11:39:20,062 - INFO - Executing sync query request_id=bd374833-6289-4844-9ef7-594dbd9f02db
+2026-12-13 11:39:22,131 - INFO - Executing sync query request_id=a6ac6260-69b9-4671-88db-663daae2ed0f
+2026-12-13 11:39:24,512 - INFO - Executing sync query request_id=1b97f9f6-0b5a-4462-a389-2ff53f7ed1ee
+2026-12-13 11:39:26,724 - INFO - Executing sync query request_id=9b2cb3c8-bf21-4685-a1b5-989bdc7e8ffb
+2026-12-13 11:39:28,871 - INFO - Executing sync query request_id=1595c348-15ad-4579-8e8a-2a0fa8643096
+2026-12-13 11:39:31,008 - INFO - Executing sync query request_id=52fe19b9-3a4a-4d39-8425-35d3d61b9e32
+2026-12-13 11:39:33,435 - INFO - Executing sync query request_id=7b03a018-5bc4-4503-94c9-47fc7ae84cc1
+2026-12-13 11:39:36,191 - INFO - Executing sync query request_id=c2f64e2a-0dfb-4dd5-955c-d5cbe0af4d64
+2026-12-13 11:39:38,428 - INFO - Executing sync query request_id=4e302d2e-18e8-43a1-b3c1-5dc877ebf023
+2026-12-13 11:39:40,642 - INFO - Executing sync query request_id=974a6bbf-87a3-495f-8615-17c82e6eec37
+2026-12-13 11:39:42,999 - INFO - Executing sync query request_id=d0a17240-fe6f-4d14-9e12-a62f44c16ac5
+2026-12-13 11:39:45,204 - INFO - Executing sync query request_id=fd53540a-1064-442e-9cd6-9b7a46f5ed1b
+2026-12-13 11:39:47,365 - INFO - Executing sync query request_id=f89e5e2c-c216-4688-a495-28a6b66b1fcf
+2026-12-13 11:39:49,438 - INFO - Executing sync query request_id=b0c36de0-5812-4da9-aced-31200eab69af
+2026-12-13 11:39:51,649 - INFO - Executing sync query request_id=26a32cf7-2c52-4db6-a706-df10ebd649c1
+2026-12-13 11:39:54,280 - INFO - Executing sync query request_id=66dd4663-c610-45f2-bc34-2a08a34f3571
+2026-12-13 11:39:56,245 - INFO - Executing sync query request_id=f2ff457f-a1b9-4fc0-80c5-5e1cc2b8486d
+2026-12-13 11:39:58,372 - INFO - Executing sync query request_id=94e723d8-df58-4640-8344-f3d93f5cb382
+2026-12-13 11:40:02,388 - INFO - Executing sync query request_id=80da81a6-81a0-4f95-b14c-efaff1145218
+2026-12-13 11:40:05,645 - INFO - Executing sync query request_id=1a5e605f-14a1-4e36-bdb5-364e10b9f33c
+2026-12-13 11:40:08,899 - INFO - Executing sync query request_id=8f5cf8e0-4ae8-42d1-adb7-ebe27907bbaa
+2026-12-13 11:40:12,298 - INFO - Executing sync query request_id=36da01c4-6bc8-47db-bae4-410513516226
+2026-12-13 11:40:15,071 - INFO - Executing sync query request_id=3245e1bc-69d0-4c41-8df4-90cbde1c5f10
+2026-12-13 11:40:17,286 - INFO - Executing sync query request_id=c4a9e1a8-0c56-46aa-8cc9-ec99f1925505
+2026-12-13 11:40:19,545 - INFO - Executing sync query request_id=08a0c1d4-332c-443f-8f91-0c049f1b5717
+2026-12-13 11:40:22,134 - INFO - Executing sync query request_id=fd1f1388-7633-4134-bcf4-d008b9ef7835
+2026-12-13 11:40:24,360 - INFO - Executing sync query request_id=0ed7efd2-d291-49f5-ba5c-3e94b0fae60a
+2026-12-13 11:40:26,671 - INFO - Executing sync query request_id=47c3c9c3-4fef-493c-8d84-47eb0ab55437
+2026-12-13 11:40:28,797 - INFO - Executing sync query request_id=4497dd67-2036-46d8-8bbf-c60a5dbe774a
+2026-12-13 11:40:31,118 - INFO - Executing sync query request_id=8a18ddd9-29cf-45ab-8a4d-7aded7366d16
+2026-12-13 11:40:33,813 - INFO - Executing sync query request_id=3565491e-96ca-4ea9-87e7-2ad92d94f391
+2026-12-13 11:40:36,438 - INFO - Executing sync query request_id=047d83da-4025-462e-9837-db54df01ed80
+2026-12-13 11:40:38,653 - INFO - Executing sync query request_id=e76cb1e6-b144-43b4-9627-83253716ba6c
+2026-12-13 11:40:40,974 - INFO - Executing sync query request_id=0b216ca0-0d83-4e55-bb6e-c16cbfb69f3a
+2026-12-13 11:40:43,481 - INFO - Executing sync query request_id=31ac69c2-906d-47c5-939e-93d9a9da22a3
+2026-12-13 11:40:45,845 - INFO - Executing sync query request_id=e950977f-7918-46e8-9193-115572422323
+2026-12-13 11:40:48,048 - INFO - Executing sync query request_id=8e92671b-e9d7-498c-9581-ff0776a24aee
+2026-12-13 11:40:50,113 - INFO - Executing sync query request_id=1eea53bf-9a73-43cf-929c-5cffac0845c3
+2026-12-13 11:40:52,158 - INFO - Executing sync query request_id=bea087f3-b9d0-45ef-8a66-92084da3858a
+2026-12-13 11:40:54,418 - INFO - Executing sync query request_id=365c10c9-5b4d-4e6f-bd6e-3e06b75ff591
+2026-12-13 11:40:58,225 - INFO - Executing sync query request_id=f24f60a6-89b6-42df-8ce1-e518741b1908
+2026-12-13 11:41:01,576 - INFO - Executing sync query request_id=c70a6219-ced5-4cab-97b9-5b059778654a
+2026-12-13 11:41:05,601 - INFO - Executing sync query request_id=4844fe58-d00e-45e6-b07b-28f75856df3d
+2026-12-13 11:41:08,937 - INFO - Executing sync query request_id=b437ad43-dcdc-4c76-98e5-81f75d8797ca
+2026-12-13 11:41:11,680 - INFO - Executing sync query request_id=ab1cde34-d3e8-453c-b12d-3f5caf54087d
+2026-12-13 11:41:14,004 - INFO - Executing sync query request_id=bd2c0270-ebb2-498f-9b87-756107a51e46
+2026-12-13 11:41:16,217 - INFO - Executing sync query request_id=362101fa-287d-4b44-9c0e-8c261ae9090b
+2026-12-13 11:41:18,387 - INFO - Executing sync query request_id=2153605a-6be2-47ba-bbd9-035f8652b701
+2026-12-13 11:41:20,606 - INFO - Executing sync query request_id=8b7a6968-d811-44ce-a2ae-10e0a4358483
+2026-12-13 11:41:22,926 - INFO - Executing sync query request_id=0fffaae1-1bdd-46bb-9d0d-0f10e80953eb
+2026-12-13 11:41:25,087 - INFO - Executing sync query request_id=cac0d1ac-d71c-4301-95d5-29ee912b20ef
+2026-12-13 11:41:27,218 - INFO - Executing sync query request_id=3c503af1-fd23-43bf-ac62-7ca303b116a0
+2026-12-13 11:41:29,377 - INFO - Executing sync query request_id=3eb48d13-6aff-4200-b9f3-86f649f7312d
+2026-12-13 11:41:31,566 - INFO - Executing sync query request_id=a420a47f-bc32-4ea0-8118-10dbaf4c5257
+2026-12-13 11:41:33,836 - INFO - Executing sync query request_id=f427a590-c157-4e42-b9f5-6948138a6d0f
+2026-12-13 11:41:36,170 - INFO - Executing sync query request_id=d564bd0d-e691-486f-b16a-530259cba2f1
+2026-12-13 11:41:38,532 - INFO - Executing sync query request_id=a3e35a24-ec44-4d61-b9ac-efd3c412fae2
+2026-12-13 11:41:40,832 - INFO - Executing sync query request_id=cc3a1ff7-d743-4df3-b175-38363bc782af
+2026-12-13 11:41:42,865 - INFO - Executing sync query request_id=e8582612-3a52-42aa-8b3c-b6a52659717c
+2026-12-13 11:41:45,534 - INFO - Executing sync query request_id=37f99816-7737-4f00-b39b-f411d1575da9
+2026-12-13 11:41:47,735 - INFO - Executing sync query request_id=4d1767cc-c7c9-424e-b588-ea30ce321ed1
+2026-12-13 11:41:49,962 - INFO - Executing sync query request_id=d21f5b5c-af9e-471c-92b4-6944430a18e7
+2026-12-13 11:41:52,101 - INFO - Executing sync query request_id=c2f36884-439d-4ac1-93d6-2dbc64c067da
+2026-12-13 11:41:54,124 - INFO - Executing sync query request_id=1423afd4-d74e-4a03-9597-240ccd9fad65
+2026-12-13 11:41:56,337 - INFO - Executing sync query request_id=0c81e05a-fb02-4d85-bc4d-daf47ad9ab44
+2026-12-13 11:41:58,565 - INFO - Executing sync query request_id=baf13d55-058d-43e7-8d75-f36160c3c62d
+2026-12-13 11:42:00,599 - INFO - Executing sync query request_id=44f4541b-31cc-47e4-a337-56afd8a3a189
+2026-12-13 11:42:03,208 - INFO - Executing sync query request_id=e78e03ea-14f1-46f6-8ec0-d5afaca787e9
+2026-12-13 11:42:05,339 - INFO - Executing sync query request_id=2539be57-78db-41cc-b2df-7bcc7073746c
+2026-12-13 11:42:07,511 - INFO - Executing sync query request_id=0c3849ad-313a-40a6-b589-c05c193b0d91
+2026-12-13 11:42:09,652 - INFO - Executing sync query request_id=ffcbcd3e-00dc-450d-9d2e-e647298f7810
+2026-12-13 11:42:11,868 - INFO - Executing sync query request_id=696eeb6f-0ce3-4ccd-a4e7-71880a4eaf85
+2026-12-13 11:42:15,317 - INFO - Executing sync query request_id=50dda779-a491-4e57-bc4d-de96fd06c3ac
+2026-12-13 11:42:18,555 - INFO - Executing sync query request_id=5271acb9-8efc-4802-b603-048f74f0e119
+2026-12-13 11:42:21,145 - INFO - Executing sync query request_id=0928a507-9ed6-4547-92e8-54785e1ecb06
+2026-12-13 11:42:23,080 - INFO - Executing sync query request_id=c37d6c60-4672-46d4-897e-e3ea71981b0d
+2026-12-13 11:42:24,969 - INFO - Executing sync query request_id=f716be39-d1bc-4af3-8a03-191a45a7aec6
+2026-12-13 11:42:27,191 - INFO - Executing sync query request_id=0aa2a860-76eb-4024-b2eb-fbf96553aafa
+2026-12-13 11:42:29,216 - INFO - Executing sync query request_id=b342212e-625a-487a-92ca-815853193c92
+2026-12-13 11:42:31,287 - INFO - Executing sync query request_id=d82d3d80-6eaf-40b0-9d6c-2feacd4672f5
+2026-12-13 11:42:33,234 - INFO - Executing sync query request_id=8356b7e3-0e8c-4f00-a223-ba0e65dcdfa8
+2026-12-13 11:42:35,467 - INFO - Executing sync query request_id=4e891d85-1c56-4cfb-818e-1797a40bf2bf
+2026-12-13 11:42:37,524 - INFO - Executing sync query request_id=4fa69f0a-b5f4-4177-9174-f70c4ce5251b
+2026-12-13 11:42:39,714 - INFO - Executing sync query request_id=4cf45889-ba03-44ce-b642-ca74f3b68977
+2026-12-13 11:42:42,014 - INFO - Executing sync query request_id=b6abc06d-bf0f-40a2-bdca-c1bf95a79abb
+2026-12-13 11:42:44,771 - INFO - Executing sync query request_id=6105d84c-b339-467d-b34b-289acad78988
+2026-12-13 11:42:46,919 - INFO - Executing sync query request_id=22b01c2e-6f8d-4b31-999c-ed96a03f172d
+2026-12-13 11:42:49,106 - INFO - Executing sync query request_id=57c4359f-f8ca-492a-bb52-50fc39adf375
+2026-12-13 11:42:51,172 - INFO - Executing sync query request_id=e9a5555e-e7dd-49df-81ef-b5bacef83377
+2026-12-13 11:42:53,265 - INFO - Executing sync query request_id=9ee7d714-ea89-4306-9c65-bf645547d657
+2026-12-13 11:42:55,394 - INFO - Executing sync query request_id=53fbfa9d-7dd9-46c5-9118-111621b32764
+2026-12-13 11:42:58,346 - INFO - Executing sync query request_id=805646e5-9d5e-4225-bd51-f23bc89d0253
+2026-12-13 11:43:00,548 - INFO - Executing sync query request_id=c6f38457-a452-4868-a532-d271d618d660
+2026-12-13 11:43:04,337 - INFO - Executing sync query request_id=15b27b27-100a-4a4d-96fc-0606851f5521
+2026-12-13 11:43:06,529 - INFO - Executing sync query request_id=5b106110-887c-4d4b-ad6a-277262549500
+2026-12-13 11:43:08,539 - INFO - Executing sync query request_id=e0fd6557-e1a4-4d79-99d3-fba43bf236b8
+2026-12-13 11:43:10,652 - INFO - Executing sync query request_id=737158ca-1902-4198-8fa6-154247d80683
+2026-12-13 11:43:13,073 - INFO - Executing sync query request_id=d082a5c9-9522-4c22-ac96-9a580abf7d44
+2026-12-13 11:43:15,240 - INFO - Executing sync query request_id=6888d2f1-59ef-4902-900d-d13639af7cf8
+2026-12-13 11:43:17,329 - INFO - Executing sync query request_id=ac1af64d-a6ee-4bcc-8380-b3418d071fc4
+2026-12-13 11:43:19,463 - INFO - Executing sync query request_id=7c30bc2b-864e-4cec-87cf-ae85b8a09931
+2026-12-13 11:43:21,645 - INFO - Executing sync query request_id=c79aa8e0-bf96-410d-b333-4d0edea688d6
+2026-12-13 11:43:23,892 - INFO - Executing sync query request_id=7310d455-1325-46cc-ba91-3fb36fb9939e
+2026-12-13 11:43:26,059 - INFO - Executing sync query request_id=b73798d6-fcc9-48c2-a851-c146cf802472
+2026-12-13 11:43:28,134 - INFO - Executing sync query request_id=a994c7e1-7ea4-4da4-9208-0bd05242e084
+2026-12-13 11:43:30,217 - INFO - Executing sync query request_id=c81b4b30-421d-4650-ae54-c694a482958a
+2026-12-13 11:43:32,420 - INFO - Executing sync query request_id=c9a73c10-64f8-4f21-8159-65118c9e8074
+2026-12-13 11:43:34,444 - INFO - Executing sync query request_id=af7e25c7-e421-4bb9-8bbf-cb8d39c890e4
+2026-12-13 11:43:36,930 - INFO - Executing sync query request_id=d3cc8cf0-300e-49b8-9440-9ae53fb08dd5
+2026-12-13 11:43:39,177 - INFO - Executing sync query request_id=925a291a-fbef-4170-b45a-1384c36ca3e1
+2026-12-13 11:43:41,075 - INFO - Executing sync query request_id=a7fa9ef0-dfd0-495b-9987-e1d6cc78e033
+2026-12-13 11:43:42,919 - INFO - Executing sync query request_id=7a4689fb-451c-44e8-bf3f-0ee546480d2f
+2026-12-13 11:43:44,975 - INFO - Executing sync query request_id=73adddf7-027d-49de-90b0-a9aafba57a85
+2026-12-13 11:43:46,867 - INFO - Executing sync query request_id=2c95ef31-2ff9-41eb-8b48-f881d2de0a44
+2026-12-13 11:43:50,282 - INFO - Executing sync query request_id=e5d4e1cb-640b-40e9-b2d4-8408184401e3
+2026-12-13 11:43:52,455 - INFO - Executing sync query request_id=cb5adbae-3298-4635-a046-7dbc74170e8f
+2026-12-13 11:43:55,112 - INFO - Executing sync query request_id=32fcb160-ed56-4f51-9401-ad405805248e
+2026-12-13 11:43:57,468 - INFO - Executing sync query request_id=290c17e4-ec77-450d-b9cf-57bbde9bf375
+2026-12-13 11:43:59,658 - INFO - Executing sync query request_id=22012c9f-a951-405b-a81b-41dee86aefff
+2026-12-13 11:44:01,684 - INFO - Executing sync query request_id=906fdd3c-66cb-4223-93a7-02c348747a48
+2026-12-13 11:44:03,977 - INFO - Executing sync query request_id=9f76dd87-df73-434f-8435-177f62ec4551
+2026-12-13 11:44:05,998 - INFO - Executing sync query request_id=bf8de356-7f1a-4965-bece-895f5f25a126
+2026-12-13 11:44:08,077 - INFO - Executing sync query request_id=a23d044e-d798-4fb0-a19d-a7c988c1afc9
+2026-12-13 11:44:10,241 - INFO - Executing sync query request_id=28494c7e-2f21-40a2-bdc5-1a6f5d4da5a6
+2026-12-13 11:44:12,409 - INFO - Executing sync query request_id=3dbcdd8e-3622-4bb5-8afb-068ad47ba511
+2026-12-13 11:44:14,728 - INFO - Executing sync query request_id=fb17a3d9-25bc-4d0b-90fb-7c8d79e00beb
+2026-12-13 11:44:16,759 - INFO - Executing sync query request_id=46c787cf-c4e4-4123-9221-69354f6c7fed
+2026-12-13 11:44:18,865 - INFO - Executing sync query request_id=93418bfc-d9b9-4c03-b084-656913a58290
+2026-12-13 11:44:20,968 - INFO - Executing sync query request_id=912abd16-efea-4d7e-be82-e54601f7c1df
+2026-12-13 11:44:22,997 - INFO - Executing sync query request_id=e4b8c71e-ef16-40a2-b29f-66c11605cc46
+2026-12-13 11:44:25,084 - INFO - Executing sync query request_id=a38b8bd0-b997-422d-b832-fdd41749e70b
+2026-12-13 11:44:27,123 - INFO - Executing sync query request_id=98ea7a6d-c5f2-47ad-a4e6-af78c2d2355f
+2026-12-13 11:44:29,172 - INFO - Executing sync query request_id=2e40970a-50d5-4e08-89bd-966a0c01d3cc
+2026-12-13 11:44:31,350 - INFO - Executing sync query request_id=156f9f34-7e51-4ead-bc2f-e27d8b4fe76a
+2026-12-13 11:44:33,624 - INFO - Executing sync query request_id=6fed36e5-91bc-4c28-916f-bc682d226216
+2026-12-13 11:44:35,700 - INFO - Executing sync query request_id=21e3d206-d03a-4c83-b211-85eaa89f4742
+2026-12-13 11:44:38,138 - INFO - Executing sync query request_id=e2a296d7-7905-4a1e-a87f-954646330c2c
+2026-12-13 11:44:40,091 - INFO - Executing sync query request_id=da903018-8417-45b3-8335-548487de379d
+2026-12-13 11:44:41,973 - INFO - Executing sync query request_id=9e4c137d-9bf6-4ecd-9be7-759148ea8d89
+2026-12-13 11:44:44,253 - INFO - Executing sync query request_id=d7d6b7db-6371-4f9a-b5d5-b1934a659f5f
+2026-12-13 11:44:46,378 - INFO - Executing sync query request_id=574d99ad-480e-4dfe-b57a-d7d7b58f97e1
+2026-12-13 11:44:48,471 - INFO - Executing sync query request_id=86ae46b4-ffea-491f-8b0b-c660c0b4e212
+2026-12-13 11:44:50,491 - INFO - Executing sync query request_id=74251f66-f933-4b9c-8ce5-36137800522c
+2026-12-13 11:44:52,375 - INFO - Executing sync query request_id=baae007a-39ea-4063-83a1-ab63de2a6ae2
+2026-12-13 11:44:55,100 - INFO - Executing sync query request_id=2a74ee4b-0c9f-4322-858b-67302783d755
+2026-12-13 11:44:57,279 - INFO - Executing sync query request_id=4085aba1-7b9b-4eea-82fc-285e34f5becd
+2026-12-13 11:44:59,425 - INFO - Executing sync query request_id=a3dd1757-8529-4e87-a497-0964fb396f1f
+2026-12-13 11:45:01,423 - INFO - Executing sync query request_id=97e2a4cb-f823-4486-8a09-c3ba6cd1feaf
+2026-12-13 11:45:04,709 - INFO - Executing sync query request_id=d45fb797-cd16-4f01-8f46-04d0546520ee
+2026-12-13 11:45:06,953 - INFO - Executing sync query request_id=dac1513e-b381-417c-ba3e-90f2d0c9b564
+2026-12-13 11:45:10,155 - INFO - Executing sync query request_id=ceb44a72-113a-4ede-ab83-4f29c9261ee6
+2026-12-13 11:45:13,127 - INFO - Executing sync query request_id=a1e5e1f8-dade-4c5f-ac07-d88a9d6e1fa4
+2026-12-13 11:45:15,278 - INFO - Executing sync query request_id=4e433b01-9692-477f-8e3b-178c90bcd9ce
+2026-12-13 11:45:17,797 - INFO - Executing sync query request_id=588da246-78fd-4c8a-a0bb-1f8ab60c5c21
+2026-12-13 11:45:19,796 - INFO - Executing sync query request_id=387c2f21-a067-4c60-a483-aeb716b17394
+2026-12-13 11:45:21,766 - INFO - Executing sync query request_id=bc434de0-37da-4b75-b320-bab95077004f
+2026-12-13 11:45:24,245 - INFO - Executing sync query request_id=73d3e5de-b7ca-4539-8020-35ee5720bab7
+2026-12-13 11:45:26,471 - INFO - Executing sync query request_id=d5afeb8e-a444-40bc-af2b-de405e5c7e9d
+2026-12-13 11:45:28,723 - INFO - Executing sync query request_id=ccd9617a-6d7e-465d-95c9-24f0c617ff60
+2026-12-13 11:45:30,796 - INFO - Executing sync query request_id=cf183627-a9cc-47ae-b16b-f68f23abe0fe
+2026-12-13 11:45:32,825 - INFO - Executing sync query request_id=319ba449-9e34-4ed2-907a-d9b755cfa5cb
+2026-12-13 11:45:35,205 - INFO - Executing sync query request_id=dfb88a86-3413-47d5-8dab-b53a120429fe
+2026-12-13 11:45:37,616 - INFO - Executing sync query request_id=97ac6c87-2b7a-40a6-8a79-9145fb5ec450
+2026-12-13 11:45:40,279 - INFO - Executing sync query request_id=800db847-02ab-4ff9-a570-932eac96c7dc
+2026-12-13 11:45:42,417 - INFO - Executing sync query request_id=a53ba78b-9d13-4294-a6dc-f0514af83e5d
+2026-12-13 11:45:44,918 - INFO - Executing sync query request_id=87fafe8f-fd0c-4d6d-a60e-2429c9630c47
+2026-12-13 11:45:47,479 - INFO - Executing sync query request_id=bd471186-1159-40db-b00c-076b13aabfd6
+2026-12-13 11:45:49,867 - INFO - Executing sync query request_id=b841f076-6f5b-43cf-9e06-419bd66f7e0f
+2026-12-13 11:45:52,047 - INFO - Executing sync query request_id=6c1a708f-7aa0-4b67-83ea-fd8041dcfa4d
+2026-12-13 11:45:54,493 - INFO - Executing sync query request_id=74a3d2cb-1937-4735-9ad1-373559bfced5
+2026-12-13 11:45:56,659 - INFO - Executing sync query request_id=750a01d9-6c3a-4292-97f8-5c3451a52d9d
+2026-12-13 11:45:58,791 - INFO - Executing sync query request_id=e647e417-b0ee-4376-af37-e92b09ea22e3
+2026-12-13 11:46:01,824 - INFO - Executing sync query request_id=53328ba9-859b-4ece-add6-e2c6c09642e3
+2026-12-13 11:46:05,695 - INFO - Executing sync query request_id=a12053df-f6a2-4250-920e-e1f84ca3e4cd
+2026-12-13 11:46:07,968 - INFO - Executing sync query request_id=a2672433-11b5-4b89-8599-d32ba7a910ec
+2026-12-13 11:46:11,199 - INFO - Executing sync query request_id=2d71770d-e122-4866-a827-2d4dfb79cb95
+2026-12-13 11:46:13,704 - INFO - Executing sync query request_id=52fa3bcc-66a1-41db-9295-3fa9b84c57f9
+2026-12-13 11:46:15,767 - INFO - Executing sync query request_id=3aa99e47-2225-4bad-9537-00066fbc1a98
+2026-12-13 11:46:17,885 - INFO - Executing sync query request_id=3a2afb6c-9b2a-4c2f-8aa8-dcfe6bb004ad
+2026-12-13 11:46:20,296 - INFO - Executing sync query request_id=f8476929-e2da-4d38-a553-cfc876ddbeff
+2026-12-13 11:46:22,552 - INFO - Executing sync query request_id=9c60f8f8-dc93-4b9b-a5a2-8e61195fc082
+2026-12-13 11:46:24,928 - INFO - Executing sync query request_id=70045a91-5873-4868-8b54-5d4ce4a8fffd
+2026-12-13 11:46:27,156 - INFO - Executing sync query request_id=37807c81-1e75-445b-b60d-eb035317cbf8
+2026-12-13 11:46:29,363 - INFO - Executing sync query request_id=e4874026-2778-4b31-bf23-11424d27c024
+2026-12-13 11:46:31,404 - INFO - Executing sync query request_id=bbc8dfb3-33c5-463b-a122-8c2482e3b147
+2026-12-13 11:46:34,319 - INFO - Executing sync query request_id=c509e2c2-ae69-44dd-bc83-36f091a40dfb
+2026-12-13 11:46:36,788 - INFO - Executing sync query request_id=e61cc619-3f98-4e06-bd68-82e7aebe8d17
+2026-12-13 11:46:38,966 - INFO - Executing sync query request_id=ec12da5b-a868-4eea-ab8e-edcb2f7fc9e6
+2026-12-13 11:46:41,268 - INFO - Executing sync query request_id=fd65d402-25cb-460d-8575-da8b1e3a42c1
+2026-12-13 11:46:43,510 - INFO - Executing sync query request_id=d92414aa-12be-4aa1-9f2a-794225b3d142
+2026-12-13 11:46:45,478 - INFO - Executing sync query request_id=3a02fc53-0e77-4f8a-b10f-b88f3fca5294
+2026-12-13 11:46:47,462 - INFO - Executing sync query request_id=77a42171-5b0a-42d6-9f10-b88d16e143b1
+2026-12-13 11:46:49,788 - INFO - Executing sync query request_id=c0192eb9-8bf8-4a7c-b5f6-60d591af593c
+2026-12-13 11:46:52,461 - INFO - Executing sync query request_id=0f07b1e0-fbc7-4545-ba1e-241b728f9340
+2026-12-13 11:46:54,589 - INFO - Executing sync query request_id=8110f554-0e15-4d35-af7d-7c03044386d7
+2026-12-13 11:46:56,548 - INFO - Executing sync query request_id=71ba2dd1-b66a-4f5f-b645-b00e2debea4c
+2026-12-13 11:46:58,452 - INFO - Executing sync query request_id=cfcc5ab7-c7f3-4ff6-be7a-5b7f8939e7ff
+2026-12-13 11:47:00,407 - INFO - Executing sync query request_id=baa66191-b3a4-447f-a2f2-caa5f3896df5
+2026-12-13 11:47:02,498 - INFO - Executing sync query request_id=21edc93e-9516-4956-85ba-25c4012db660
+2026-12-13 11:47:04,536 - INFO - Executing sync query request_id=5282a7a9-c9ad-4948-94e6-622dae8ba29f
+2026-12-13 11:47:06,455 - INFO - Executing sync query request_id=87238082-1ca4-4aff-9dee-f0290f3ce6a5
+2026-12-13 11:47:08,413 - INFO - Executing sync query request_id=fa2a9f50-840f-403e-8d22-a221aa4a41dc
+2026-12-13 11:47:10,717 - INFO - Executing sync query request_id=ef7f7974-e08f-429f-9aa7-a2e11df3788b
+2026-12-13 11:47:13,214 - INFO - Executing sync query request_id=a58b7528-ebee-41ad-92eb-124e0184e2a8
+2026-12-13 11:47:15,222 - INFO - Executing sync query request_id=fe7ed00e-d75e-46f7-8744-379554476630
+2026-12-13 11:47:17,339 - INFO - Executing sync query request_id=1229a755-1f82-40c8-a149-786872a678f3
+2026-12-13 11:47:19,383 - INFO - Executing sync query request_id=2b3b86d1-f5ed-4496-9a39-cb23b7256ab0
+2026-12-13 11:47:21,611 - INFO - Executing sync query request_id=a39eaa66-1e25-42f3-9909-1be2a903a2e9
+2026-12-13 11:47:23,755 - INFO - Executing sync query request_id=c5f42870-6745-47ba-8e27-c48c71644413
+2026-12-13 11:47:26,002 - INFO - Executing sync query request_id=17d74286-feb1-4adc-8cfa-85a892a2dcd4
+2026-12-13 11:47:28,215 - INFO - Executing sync query request_id=47041863-857a-439b-ab69-719f3b449478
+2026-12-13 11:47:30,450 - INFO - Executing sync query request_id=f14ddd71-178c-497d-98a9-ce9b5531ce12
+2026-12-13 11:47:33,519 - INFO - Executing sync query request_id=13f7e99a-8c98-44ff-8b2e-d534a0480634
+2026-12-13 11:47:36,139 - INFO - Executing sync query request_id=e858517a-0e9a-4b5f-a309-079258c6719f
+2026-12-13 11:47:38,715 - INFO - Executing sync query request_id=fc439386-7874-47fb-865d-887d0a7a7f74
+2026-12-13 11:47:40,889 - INFO - Executing sync query request_id=ccd159c5-35a6-420a-8da6-f93a19f03e5c
+2026-12-13 11:47:42,971 - INFO - Executing sync query request_id=a4c485e4-6bcd-41b2-940c-9a6f1354ffeb
+2026-12-13 11:47:45,094 - INFO - Executing sync query request_id=0f2fcbae-a696-40f6-9045-cbc826985af0
+2026-12-13 11:47:47,200 - INFO - Executing sync query request_id=6b8919e7-ba1f-4ed1-9ae5-6397529901c1
+2026-12-13 11:47:50,125 - INFO - Executing sync query request_id=dc43d1d1-af16-48e8-a8be-c81d682ce374
+2026-12-13 11:47:52,442 - INFO - Executing sync query request_id=ed723512-981a-4a84-9b3f-60264da87996
+2026-12-13 11:47:54,504 - INFO - Executing sync query request_id=4cd1fa3f-e91e-409d-8484-a588ab96b8a1
+2026-12-13 11:47:56,541 - INFO - Executing sync query request_id=f2cb6410-bc73-406d-84dc-6e4c767f4fa8
+2026-12-13 11:47:58,522 - INFO - Executing sync query request_id=fcdff845-fab5-4ecb-83a0-bd022cd832ef
+2026-12-13 11:48:00,576 - INFO - Executing sync query request_id=3effdc65-9f78-49ad-8f26-4a9f0ebeea54
+2026-12-13 11:48:03,151 - INFO - Executing sync query request_id=9672bdea-7780-46a6-b35d-6cd43feb24f3
+2026-12-13 11:48:05,468 - INFO - Executing sync query request_id=8afb9195-0175-4a0c-b42d-d68356c34f73
+2026-12-13 11:48:07,488 - INFO - Executing sync query request_id=b33fa7ee-f029-416c-80d3-188eb41c170f
+2026-12-13 11:48:09,576 - INFO - Executing sync query request_id=0858d65f-73f5-48e7-b63c-9d1b9ba2e930
+2026-12-13 11:48:11,150 - INFO - Executing sync query request_id=ac7ea03c-e528-4505-80bb-6a15d02ff472
+2026-12-13 11:48:11,312 - INFO - Registros cargados: 399697
+2026-12-13 11:48:11,312 - INFO - Duplicados omitidos: 0
+2026-12-13 11:48:11,313 - INFO - Carga de FACT_DELIVERIES finalizada correctamente.
+2026-12-13 11:48:11,497 - INFO - Executing sync query request_id=ea60a52d-29c8-437c-a306-a96658dd14a0
+2026-12-13 11:48:11,712 - INFO - Executing sync query request_id=47b20140-f9d3-476c-a814-8593889a9666
+2026-12-13 11:48:12,416 - INFO - Executing sync query request_id=7af0df62-f989-4146-85e9-30fefda849c4
+2026-12-13 11:48:12,579 - INFO - Totales diarios calculados correctamente.
+2026-12-13 11:48:12,580 - INFO - ETL completado en 1223.84 segundos
+2026-12-13 11:48:12,580 - INFO - Métricas: {
+  "records_extracted": 399697,
+  "records_transformed": 399697,
+  "records_loaded": 399697,
+  "errors": 0,
+  "rejected_records": 0
+}
+2026-12-13 11:48:12,580 - INFO - Conexión PostgreSQL cerrada.
+2026-12-13 11:48:12,581 - INFO - Closing connection
+2026-12-13 11:48:12,581 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-13 11:48:12,728 - INFO - Initiating session logout
+2026-12-13 11:48:12,880 - INFO - Session logout completed successfully
+2026-12-13 11:48:12,880 - INFO - Logout completed successfully
+2026-12-13 11:48:12,880 - INFO - Connection closed successfully
+2026-12-13 11:48:12,881 - INFO - Conexión Snowflake cerrada.
+2026-12-14 02:00:18,710 - INFO - Iniciando ETL - Batch ID: 1797231618
+2026-12-14 02:00:18,917 - INFO -  Conectado a PostgreSQL
+2026-12-14 02:00:19,019 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-14 02:00:19,020 - INFO - reusing the cached HTTP client proxy_mode=env
+2026-12-14 02:00:19,022 - INFO - Starting Snowflake login process
+2026-12-14 02:00:19,025 - INFO - Making Snowflake login request login_url=https://OBIEBSR-LC24442.snowflakecomputing.com/session/v1/login-request
+2026-12-14 02:00:21,837 - INFO - Snowflake login completed successfully session_id=6586298601 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.101 dpop_bound=false
+2026-12-14 02:00:21,843 - INFO -  Conectado a Snowflake
+2026-12-14 02:00:21,849 - INFO - Executing sync query request_id=be12c580-cff9-4b50-a0f2-e05d54218b46
+2026-12-14 02:00:22,981 - INFO - Carga histórica detectada en Snowflake: iniciando extracción diaria incremental.
+2026-12-14 02:00:22,981 - INFO - Iniciando extracción de datos...
+2026-12-14 02:00:22,981 - INFO - Extracción diaria: día anterior
+2026-12-14 02:00:23,373 - INFO - Extraídos 0 registros
+2026-12-14 02:00:23,374 - WARNING - No se encontraron entregas para procesar.
+2026-12-14 02:00:23,374 - INFO - Conexión PostgreSQL cerrada.
+2026-12-14 02:00:23,379 - INFO - Closing connection
+2026-12-14 02:00:23,379 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-14 02:00:23,546 - INFO - Initiating session logout
+2026-12-14 02:00:23,719 - INFO - Session logout completed successfully
+2026-12-14 02:00:23,719 - INFO - Logout completed successfully
+2026-12-14 02:00:23,719 - INFO - Connection closed successfully
+2026-12-14 02:00:23,720 - INFO - Conexión Snowflake cerrada.
